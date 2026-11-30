@@ -2,7 +2,7 @@
 <html lang="he" dir="rtl">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-SMpOeClFYub8zo+pwxemobQbRORSWMa1IcwBVm2wG+o=' 'sha256-mxEOw+uOFOJaW8eF1nIxgwj318E3EyfNOBFEllGqrOM=' https://static.cloudflareinsights.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data: blob:; connect-src 'self' https://formsubmit.co https://cloudflareinsights.com https://script.google.com https://script.googleusercontent.com; object-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-SMpOeClFYub8zo+pwxemobQbRORSWMa1IcwBVm2wG+o=' 'sha256-ODrNblp8+ajKreu1BCwOzCF/WgmIsoa3eN4m9hylaQM=' https://static.cloudflareinsights.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data: blob:; connect-src 'self' https://formsubmit.co https://cloudflareinsights.com https://script.google.com https://script.googleusercontent.com; object-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>הדף לא נמצא — עופר ממן</title>
 <meta name="description" content="הדף לא נמצא">
@@ -33,10 +33,11 @@ a{color:inherit}img{display:block;max-width:100%}
 .art-grid{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:clamp(32px,6vw,90px);align-items:center;padding:clamp(24px,4vw,48px) 0 clamp(48px,7vw,90px)}
 @media (max-width:860px){.art-grid{grid-template-columns:1fr}}
 .art-img{margin:0;display:flex;justify-content:center}
-.art-img img{max-height:min(78vh,900px);width:auto;max-width:100%;box-shadow:var(--shadow);cursor:zoom-in}
+.art-img img{max-height:min(78vh,900px);width:auto;height:auto;max-width:100%;box-shadow:var(--shadow);cursor:zoom-in}
 @media (max-width:860px){.art-img img{max-height:66vh}}
 h1{font-family:var(--serif);font-weight:400;font-size:clamp(2.2rem,4.6vw,3.6rem);line-height:1.1;margin:.3em 0 .15em}
 .alt-title{color:var(--muted);margin:0 0 1.4em;font-size:1rem}
+.story{font-family:var(--serif);font-size:1.12rem;line-height:1.7;color:var(--ink-2);margin:0 0 1.6em;max-width:32em}
 dl{display:grid;grid-template-columns:auto 1fr;gap:10px 26px;margin:0 0 28px;padding:22px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
 dt{color:var(--muted);font-size:.9rem;letter-spacing:.1em;padding-top:3px}dd{margin:0}
 .frame{display:flex;gap:14px;align-items:flex-start;color:var(--ink-2);font-size:1.04rem;margin:0 0 28px}
@@ -82,7 +83,7 @@ footer{border-top:1px solid var(--line);padding:28px 0;font-size:.94rem;color:va
 </main>
 <script>
 (function(){
-  var T = {"brand": ["עופר ממן", "Ofer Maman"], "navWorks": ["יצירות", "Works"], "navAbout": ["אודות", "About"], "navBuy": ["רכישה", "Purchase"], "title": ["הדף לא נמצא — עופר ממן", "Page not found — Ofer Maman"], "h": ["הדף הזה לא נמצא", "This page could not be found"], "p": ["ייתכן שהקישור שגוי, או שהדף הועבר. כל הציורים מחכים בגלריה.", "The link may be wrong, or the page has moved. All the paintings are waiting in the gallery."], "b1": ["לגלריה", "To the gallery"], "b2": ["לדף הבית", "Home"]};
+  var T = {"brand": ["עופר ממן", "Ofer Maman"], "navWorks": ["יצירות", "Works"], "navAbout": ["אודות", "About"], "navBuy": ["רכישה", "Purchase"], "title": ["הדף לא נמצא — עופר ממן", "Page not found — Ofer Maman"], "h": ["הדף הזה לא נמצא", "We couldn’t find this page"], "p": ["ייתכן שהקישור שגוי, או שהדף הועבר. כל הציורים מחכים בגלריה.", "The link may be broken, or the page may have moved. All the paintings are still waiting for you in the gallery."], "b1": ["לגלריה", "Go to the gallery"], "b2": ["לדף הבית", "Home"]};
   var q = new URLSearchParams(location.search).get('lang'), lang = 'he';
   try { lang = q === 'en' || q === 'he' ? q : (localStorage.getItem('gallery-lang') || 'he'); } catch (e) { if (q === 'en') lang = 'en'; }
   function apply(l){
