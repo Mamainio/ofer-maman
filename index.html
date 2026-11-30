@@ -2,7 +2,7 @@
 <html lang="he" dir="rtl">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-QJUKlSV4oe2YuXKvBRT49jWllGutRLF7En6CxEtTgy0=' https://static.cloudflareinsights.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data: blob:; connect-src 'self' https://formsubmit.co https://cloudflareinsights.com https://script.google.com https://script.googleusercontent.com; object-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-n//eZ/eY7qkodeXIK+NeT7kPtXQhnxNv8oHTxO76h8w=' https://static.cloudflareinsights.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data: blob:; connect-src 'self' https://formsubmit.co https://cloudflareinsights.com https://script.google.com https://script.googleusercontent.com; object-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>עופר ממן · Ofer Maman — ריאליזם · ציורי שמן על קנבס</title>
 <meta name="description" content="עופר ממן (Ofer Maman), צייר — ציורי שמן ריאליסטיים על קנבס: נופים, דיוקנאות, בעלי חיים וטבע דומם. אפשר להוסיף מסגרת עץ בעבודת יד.">
@@ -820,7 +820,7 @@ const I18N = {
     subj: { land: 'Landscapes & places', people: 'Figures & portraits', animals: 'Animals', still: 'Still life', flowers: 'Flowers & plants' },
     a11y: 'Accessibility', zoomHint: 'Double-tap or pinch to zoom',
     allWorks: 'All works', roomsEyebrow: 'The gallery by subject', backRooms: 'All subjects', nPaint: n => `${n} paintings`, openFull: 'view full size',
-    heroCount: n => ` · ${n} paintings`, heroToGallery: 'View the gallery', heroCommission: 'Commission a painting', waBtn: 'WhatsApp', workPage: 'Open the painting’s page →', waPrefer: 'Prefer WhatsApp?', waSend: 'Send a message',
+    heroCount: n => ` · ${n} paintings`, heroToGallery: 'View the gallery', heroCommission: 'Order a Custom Painting', waBtn: 'WhatsApp', workPage: 'Open the painting’s page →', waPrefer: 'Prefer WhatsApp?', waSend: 'Send a message',
     waMsg: (t, n, url) => `Hello Ofer, I came across your painting "${t}" (No. ${n}) on your website and would love to know more about it.\n${url}`,
     waGeneral: 'Hello Ofer, I came across your website and would love to know more about your paintings.',
     viewPainting: 'Painting', viewFramed: 'Framed',
@@ -830,13 +830,13 @@ const I18N = {
     rights: 'All rights reserved',
     lbLabel: 'Painting viewer', lbPrev: 'Previous painting', lbNext: 'Next painting', close: 'Close',
     year: 'Year', technique: 'Technique', size: 'Size', cm: 'cm', buyBtn: 'Ask about this painting',
-    buyEyebrow: 'Buy or commission a painting', buyTitle: 'Interested in a painting?',
-    buyP1: 'Every work in the gallery is an original, most of them oil on canvas. You are welcome to ask about any painting you see here, or about commissioning a new one.',
+    buyEyebrow: 'Buy a painting or order a custom one', buyTitle: 'Interested in a painting?',
+    buyP1: 'Every work in the gallery is an original, most of them oil on canvas. You are welcome to ask about any painting you see here, or about ordering a custom painting.',
     buyP2: 'Leave your details and your message will go straight to Ofer, who will get back to you personally.',
     frameTitle: 'Handmade wooden frame', frameText: 'Any painting can be fitted with a wooden frame, made by hand by Ofer himself.',
     fName: 'Full name *', fPhone: 'Phone', fEmail: 'Email', fWork: 'Which painting?',
     fFrame: 'I’d also like a handmade wooden frame', fMsg: 'Message', fMsgPh: 'Questions, preferred size, collection or delivery…', fSend: 'Send message',
-    chooseWork: 'Choose a painting…', custom: 'A commissioned painting', undecided: 'I haven’t decided yet', no: 'No.',
+    chooseWork: 'Choose a painting…', custom: 'A custom painting', undecided: 'I haven’t decided yet', no: 'No.',
     buyNote: a => `Your message goes straight to Ofer. You can also email him at ${a}`,
     needName: 'Please enter your name',
     needContact: 'Please leave a phone number or an email address so Ofer can reply',
@@ -1294,7 +1294,7 @@ async function sendInquiry(form){
   try {
     if (INQUIRY_URL){
       const enOf = x => (x && x.n && COLLECTION.find(c => c.n === x.n)?.en) || (x && x.title) || '';
-      const workEn = !sel.value ? '' : sel.value === 'custom' ? 'Commissioned painting' : sel.value === 'undecided' ? 'Not decided yet'
+      const workEn = !sel.value ? '' : sel.value === 'custom' ? 'A custom painting' : sel.value === 'undecided' ? 'Not decided yet'
                    : w ? `${w.n ? `No. ${w.n} — ` : ''}${enOf(w)}` : '';
       const payload = { name: v('name'), phone: v('phone'), email: v('email'), work: sel.value ? workHe : '', workEn,
         frame: form.elements.frame.checked, message: v('message'), lang: isEn() ? 'en' : 'he',
