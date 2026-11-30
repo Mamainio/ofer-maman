@@ -2,7 +2,7 @@
 <html lang="he" dir="rtl">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-uzAwxbGT7Glgq9R1lsXg7vszYivrckPSVDQY5gqBXTk=' https://static.cloudflareinsights.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data: blob:; connect-src 'self' https://formsubmit.co https://cloudflareinsights.com https://script.google.com https://script.googleusercontent.com; object-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-bhD05pqc3HRbxUqYDbJGQ4CC3bGGef8/F1Y9ISXX6Ao=' https://static.cloudflareinsights.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data: blob:; connect-src 'self' https://formsubmit.co https://cloudflareinsights.com https://script.google.com https://script.googleusercontent.com; object-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>עופר ממן · Ofer Maman — ריאליזם · ציורי שמן על קנבס</title>
 <meta name="description" content="עופר ממן (Ofer Maman), צייר — ציורי שמן ריאליסטיים על קנבס: נופים, דיוקנאות, בעלי חיים וטבע דומם. אפשר להוסיף מסגרת עץ בעבודת יד.">
@@ -1034,6 +1034,8 @@ const FORM_INBOX = 'ofmaman@gmail.com';                 // FormSubmit inbox — 
 // Empty = send through FormSubmit only (no number). FormSubmit also stays as the fallback if the script is unreachable.
 const INQUIRY_URL = 'https://script.google.com/macros/s/AKfycbzXgYifGnPV8FyEMXwFfnpJsdBQDCGxWVeT9WCmBXJmiHBEvLvfGyzIM7e1-egbtlr-LQ/exec';
 const WHATSAPP = '972526246915';                 // inquiries on WhatsApp go straight to Ofer
+let STORIES = {};                                    // stories.json: { n: [he, en] } — fetched once, used by the viewer
+const storyOf = w => (w.builtin && STORIES[w.n] ? STORIES[w.n][isEn() ? 1 : 0] : '') || w.description || '';
 const pageOf = w => w && w.builtin && w.n ? `art/${w.n}/` : '';
 const waLink = w => {
   const T = L(), url = w && pageOf(w) ? `https://ofermaman.com/${pageOf(w)}${isEn() ? '?lang=en' : ''}` : '';
@@ -1383,7 +1385,7 @@ const LB = {
       <p class="lb-zoom-hint">${T.zoomHint}</p>
       ${rows.length ? `<dl>${rows.map(([k, v]) => `<dt>${k}</dt><dd>${esc(v)}</dd>`).join('')}</dl>` : ''}
       ${views.length > 1 ? `<div class="lb-views">${views.map((src, v) => `<button type="button" data-view="${esc(src)}" aria-pressed="${v === 0}"><img src="${esc(v ? src : (w.thumb || src))}" alt="">${v ? T.viewFramed : T.viewPainting}</button>`).join('')}</div>` : ''}
-      ${w.description ? `<p class="desc">${esc(w.description)}</p>` : ''}
+      ${storyOf(w) ? `<p class="desc">${esc(storyOf(w))}</p>` : ''}
       <div class="lb-acts">${CONTACT_EMAIL ? `<button class="btn lb-buy" data-buy="${esc(w.id)}">${T.buyBtn}</button>` : ''}<a class="btn lb-wa" href="${esc(waLink(w))}" target="_blank" rel="noopener">${ICON.wa}${T.waBtn}</a></div>
       ${pageOf(w) ? `<a class="lb-page" href="${pageOf(w)}${isEn() ? '?lang=en' : ''}">${T.workPage}</a>` : ''}`;
     $('#lbInfo').scrollTop = 0;
@@ -1798,6 +1800,7 @@ async function init(){
   const sec = location.hash.slice(1);
   if (['buy', 'works', 'about'].includes(sec) && (sec !== 'buy' || CONTACT_EMAIL)) setTimeout(() => go(sec), 60);
 }
+fetch('stories.json').then(r => r.ok ? r.json() : {}).then(j => { STORIES = j || {}; }).catch(() => {});
 init();
 </script>
 <!-- Cloudflare Web Analytics (cookie-free visitor counts) -->
