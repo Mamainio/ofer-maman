@@ -2,7 +2,7 @@
 <html lang="he" dir="rtl">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-lq9jIvrQ9e8apwKrJsWvTY0gOyW+E9dX108kkDpXEjc=' https://static.cloudflareinsights.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data: blob:; connect-src 'self' https://formsubmit.co https://cloudflareinsights.com https://script.google.com https://script.googleusercontent.com; object-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-uzAwxbGT7Glgq9R1lsXg7vszYivrckPSVDQY5gqBXTk=' https://static.cloudflareinsights.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data: blob:; connect-src 'self' https://formsubmit.co https://cloudflareinsights.com https://script.google.com https://script.googleusercontent.com; object-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>עופר ממן · Ofer Maman — ריאליזם · ציורי שמן על קנבס</title>
 <meta name="description" content="עופר ממן (Ofer Maman), צייר — ציורי שמן ריאליסטיים על קנבס: נופים, דיוקנאות, בעלי חיים וטבע דומם. אפשר להוסיף מסגרת עץ בעבודת יד.">
@@ -1025,7 +1025,7 @@ async function processSource(dataUrl){
    The collection — photos live in works/ (full size) and works/thumbs/
    To add/rename built-in works: edit this list and bump COLLECTION_VERSION.
    ========================================================= */
-const COLLECTION_VERSION = 14;
+const COLLECTION_VERSION = 15;
 const DEFAULT_TECHNIQUE = 'שמן על קנבס';
 // Purchase inquiries are sent by e-mail to this address. Empty = the purchase section stays hidden.
 const CONTACT_EMAIL = 'contact@ofermaman.com';          // shown on the site (Cloudflare Email Routing → forwards to the family)
@@ -1079,7 +1079,7 @@ const COLLECTION = [
   { n:34, file:'34-sweeping-woman.jpg', title:'אישה מטאטאת באור', en:'Woman Sweeping in the Light', w:1138, h:1677, subject:'people', year:'2025' },
   { n:35, file:'35-waves-beach.jpg', title:'גלים על החוף', en:'Waves on the Shore', w:988, h:1471, subject:'land', year:'2026' },
   { n:37, file:'37-bull.jpg', title:'שור', en:'The Bull', w:1344, h:1080, subject:'animals', year:'2025' },
-  { n:38, file:'38-umbrella-dog.jpg', title:'האיש עם המטרייה והכלב', en:'Man with an Umbrella and a Dog', w:968, h:1204, subject:'people', year:'2025' },
+  { n:38, file:'38-umbrella-dog.jpg', title:'האיש עם המטרייה והכלב', en:'Man with an Umbrella and a Dog', w:1381, h:1754, subject:'people', year:'2025' },
   { n:39, file:'39-woman-oven.jpg', title:'אישה מול התנור', en:'Woman at the Oven', w:956, h:756, subject:'people', year:'2025' },
   { n:40, file:'40-winter-path.jpg', title:'שביל ועצים בחורף', en:'Path and Trees in Winter', w:708, h:992, year:'2025', cat:117, subject:'land' },
   { n:41, file:'41-looking-up.jpg', title:'מבט אל על', en:'Looking Up', w:656, h:1000, year:'2025', cat:122, subject:'people' },
@@ -1100,7 +1100,18 @@ const COLLECTION = [
   { n:56, file:'56-sunset-trees.jpg', title:'שקיעה וחמישה עצים', en:'Sunset with Five Trees', w:1826, h:1170, subject:'land', year:'2026' },
   { n:57, file:'57-teapot-pear.jpg', title:'קומקום ואגס', en:'Teapot and Pear', w:1140, h:1488, technique:'רישום בעפרונות צבעוניים', subject:'still', year:'2024' },
   { n:58, file:'58-autumn-road.jpg', title:'דרך כפרית בסתיו', en:'Country Road in Autumn', w:1144, h:1471, subject:'land', year:'2026' },
-  { n:59, file:'59-sailboats-sunset.jpg', title:'סירות מפרש בשקיעה', en:'Sailboats at Sunset', w:1791, h:1210, subject:'land', year:'2026' }
+  { n:59, file:'59-sailboats-sunset.jpg', title:'סירות מפרש בשקיעה', en:'Sailboats at Sunset', w:1791, h:1210, subject:'land', year:'2026' },
+  { n:60, file:'60-wide-hat-sketch.jpg', title:'אישה בכובע רחב — רישום', en:'Woman in a Wide Hat — Sketch', w:1228, h:1764, technique:'רישום בעיפרון', subject:'people', year:'2023' },
+  { n:61, file:'61-rain-cafe-sketch.jpg', title:'גשם ליד בית הקפה — רישום', en:'Rain by the Café — Sketch', w:1279, h:1661, technique:'רישום בעיפרון', subject:'people', year:'2024' },
+  { n:62, file:'62-old-woman-cat-sketch.jpg', title:'הזקנה והחתול בחלון — רישום', en:'Old Woman and Cat at the Window — Sketch', w:1193, h:1651, technique:'רישום בעיפרון', subject:'people', year:'2024' },
+  { n:63, file:'63-mother-child-sketch.jpg', title:'אם וילד — רישום', en:'Mother and Child — Sketch', w:1364, h:1800, technique:'רישום בעיפרון', subject:'people', year:'2023' },
+  { n:64, file:'64-doorway-kiss.jpg', title:'נשיקה בפתח', en:'A Kiss in the Doorway', w:1138, h:1761, subject:'people', year:'2025' },
+  { n:65, file:'65-stone-alley-boy.jpg', title:'ילד בסמטת אבן', en:'Boy in a Stone Alley', w:1458, h:1644, subject:'land', year:'2025' },
+  { n:66, file:'66-blue-veil-prayer.jpg', title:'מתפללת במעטה כחול', en:'Praying in a Blue Veil', w:1350, h:1800, subject:'people', year:'2024' },
+  { n:67, file:'67-prayer-window.jpg', title:'תפילה מול החלון', en:'Prayer at the Window', w:1215, h:1700, subject:'people', year:'2026' },
+  { n:68, file:'68-shofar.jpg', title:'תקיעת שופר', en:'Blowing the Shofar', w:1474, h:1096, subject:'people', year:'2025' },
+  { n:69, file:'69-rabbi-shtreimel.jpg', title:'רב בשטריימל', en:'Rabbi in a Shtreimel', w:940, h:1335, subject:'people', year:'2026' },
+  { n:70, file:'70-western-wall.jpg', title:'הכותל המערבי', en:'The Western Wall', w:1800, h:1238, subject:'land', year:'2026' }
 ];
 
 async function seedCollection(){
