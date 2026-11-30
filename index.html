@@ -2,7 +2,7 @@
 <html lang="he" dir="rtl">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-sIy87hN+rpgj3vlsPRPI0q0qGqdlQ5rRLMxOBgKhgHY=' https://static.cloudflareinsights.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data: blob:; connect-src 'self' https://formsubmit.co https://cloudflareinsights.com https://script.google.com https://script.googleusercontent.com; object-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-QJUKlSV4oe2YuXKvBRT49jWllGutRLF7En6CxEtTgy0=' https://static.cloudflareinsights.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data: blob:; connect-src 'self' https://formsubmit.co https://cloudflareinsights.com https://script.google.com https://script.googleusercontent.com; object-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>עופר ממן · Ofer Maman — ריאליזם · ציורי שמן על קנבס</title>
 <meta name="description" content="עופר ממן (Ofer Maman), צייר — ציורי שמן ריאליסטיים על קנבס: נופים, דיוקנאות, בעלי חיים וטבע דומם. אפשר להוסיף מסגרת עץ בעבודת יד.">
@@ -248,7 +248,8 @@ button{cursor:pointer}
 .nav-link:hover::after,.nav-link[aria-current="page"]::after{transform:scaleX(1)}
 .lang-btn{border:1px solid var(--line);border-radius:999px;padding:5px 12px;font-size:.88rem;letter-spacing:.14em;color:var(--ink-2);background:none;transition:border-color .2s,color .2s}
 .lang-btn:hover{border-color:var(--ink-2);color:var(--ink)}
-@media (max-width:440px){.nav{gap:12px}.nav-link{font-size:.96rem}.site-header .brand{font-size:1.08rem}.nav-link[data-go="works"]{display:none}}
+@media (max-width:400px){html[lang=en] .nav{gap:8px!important}html[lang=en] .lang-btn{padding:5px 8px;letter-spacing:.06em}html[lang=en] .icon-btn{width:32px;height:32px}html[lang=en] .site-header .brand{font-size:1rem}}
+@media (max-width:440px){html[lang=en] .nav-link{letter-spacing:0;font-size:.92rem}html[lang=en] .nav{gap:10px}.nav{gap:12px}.nav-link{font-size:.96rem}.site-header .brand{font-size:1.08rem}.nav-link[data-go="works"]{display:none}}
 .icon-btn{width:36px;height:36px;border-radius:50%;border:1px solid var(--line);background:none;
   display:inline-grid;place-items:center;padding:0;color:var(--ink-2);transition:border-color .2s,color .2s,background .2s}
 .icon-btn:hover{border-color:var(--ink-2);color:var(--ink)}
@@ -813,7 +814,7 @@ const I18N = {
   },
   en: {
     dir: 'ltr', switchTo: 'עב', switchLabel: 'עברית',
-    gallery: 'Gallery', navLabel: 'Main navigation', navWorks: 'Works', navAbout: 'About', navBuy: 'Purchase',
+    gallery: 'Gallery', navLabel: 'Main navigation', navWorks: 'Works', navAbout: 'About', navBuy: 'Buy a Painting',
     themeLight: 'Light mode', themeDark: 'Dark mode',
     heroEyebrow: 'Gallery · The collection', worksLabel: 'Works', filtersLabel: 'Filter by subject', loading: 'Loading the gallery…',
     subj: { land: 'Landscapes & places', people: 'Figures & portraits', animals: 'Animals', still: 'Still life', flowers: 'Flowers & plants' },
@@ -829,7 +830,7 @@ const I18N = {
     rights: 'All rights reserved',
     lbLabel: 'Painting viewer', lbPrev: 'Previous painting', lbNext: 'Next painting', close: 'Close',
     year: 'Year', technique: 'Technique', size: 'Size', cm: 'cm', buyBtn: 'Ask about this painting',
-    buyEyebrow: 'Buying & commissions', buyTitle: 'Interested in a painting?',
+    buyEyebrow: 'Buy or commission a painting', buyTitle: 'Interested in a painting?',
     buyP1: 'Every work in the gallery is an original, most of them oil on canvas. You are welcome to ask about any painting you see here, or about commissioning a new one.',
     buyP2: 'Leave your details and your message will go straight to Ofer, who will get back to you personally.',
     frameTitle: 'Handmade wooden frame', frameText: 'Any painting can be fitted with a wooden frame, made by hand by Ofer himself.',
