@@ -2,7 +2,7 @@
 <html lang="he" dir="rtl">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-n//eZ/eY7qkodeXIK+NeT7kPtXQhnxNv8oHTxO76h8w=' https://static.cloudflareinsights.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data: blob:; connect-src 'self' https://formsubmit.co https://cloudflareinsights.com https://script.google.com https://script.googleusercontent.com; object-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-pjAotoaQSFsGlwEkplER8e3NoaOC4MHB0IdJHu8eHwQ=' https://static.cloudflareinsights.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data: blob:; connect-src 'self' https://formsubmit.co https://cloudflareinsights.com https://script.google.com https://script.googleusercontent.com; object-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="p:domain_verify" content="ea7326e813c7a24d9d954670a6e93c3c"/>
 <title>עופר ממן · Ofer Maman — ריאליזם · ציורי שמן על קנבס</title>
@@ -312,6 +312,8 @@ button{cursor:pointer}
 .grid .col{flex:1;min-width:0}
 .work{margin:0 0 clamp(34px,4.4vw,60px);cursor:zoom-in;outline:none}
 .work .frame{background:var(--surface);overflow:hidden;box-shadow:var(--shadow);position:relative}
+.new-tag{position:absolute;top:10px;inset-inline-start:10px;background:var(--bg);color:var(--ink);font-size:.78rem;font-weight:600;letter-spacing:.08em;padding:3px 10px;border-radius:999px;box-shadow:0 1px 4px rgba(0,0,0,.15)}
+.sold-tag{background:#1c1a17;color:#f3ecdf}
 .work img{width:100%;height:auto;transition:transform 1s cubic-bezier(.2,.7,.2,1),opacity .6s}
 .work:hover img,.work:focus-visible img{transform:scale(1.03)}
 .work:focus-visible .frame{outline:2px solid var(--accent);outline-offset:4px}
@@ -370,6 +372,7 @@ button{cursor:pointer}
 .frame-photo{margin:28px 0 0;max-width:300px;box-shadow:var(--shadow);overflow:hidden}
 .frame-photo img{width:100%;height:auto}
 .frame-photo + .frame-note{margin-top:16px}
+.frame-note + .frame-note{margin-top:12px}
 .frame-note{display:flex;gap:16px;align-items:flex-start;border:1px solid var(--line);background:var(--surface);padding:20px 22px;margin-top:28px;max-width:34em}
 .frame-note svg{width:30px;height:30px;color:var(--accent);flex-shrink:0;margin-top:2px}
 .frame-note strong{display:block;font-family:var(--serif);font-weight:400;font-size:1.2rem}
@@ -444,35 +447,8 @@ button{cursor:pointer}
   .lb-prev{inset-inline-start:10px}.lb-next{inset-inline-end:10px}
 }
 
-/* =========================================================
-   8. Admin
-   ========================================================= */
-.admin{padding:clamp(40px,6vw,80px) 0 110px}
-.admin-head{display:flex;justify-content:space-between;align-items:flex-end;gap:20px;flex-wrap:wrap;
-  border-bottom:1px solid var(--line);padding-bottom:26px;margin-bottom:38px}
-.admin-head h1{font-family:var(--serif);font-weight:400;font-size:clamp(2rem,4.4vw,3.2rem);margin:.15em 0 0;line-height:1.1}
+/* Shared form & button styles */
 .note{font-size:1rem;color:var(--muted);margin:8px 0 0;max-width:40em}
-.tabs{display:flex;gap:4px;border:1px solid var(--line);border-radius:999px;padding:4px;overflow-x:auto;max-width:100%;scrollbar-width:none}
-.tabs button{border:0;background:none;padding:8px 18px;border-radius:999px;font-size:1.02rem;white-space:nowrap;color:var(--ink-2);transition:background .2s,color .2s}
-.tabs button[aria-selected="true"]{background:var(--ink);color:var(--bg)}
-.panel h2{font-family:var(--serif);font-weight:400;font-size:1.5rem;margin:0 0 6px}
-.panel > .note{margin-bottom:24px}
-
-.drop{border:1.5px dashed color-mix(in srgb,var(--muted) 55%,transparent);border-radius:4px;padding:clamp(40px,8vw,80px) 20px;
-  text-align:center;cursor:pointer;background:var(--surface);transition:border-color .2s,background .2s}
-.drop:hover,.drop.over{border-color:var(--accent);background:color-mix(in srgb,var(--accent) 7%,var(--surface))}
-.drop svg{width:34px;height:34px;color:var(--accent);margin:0 auto 14px}
-.drop strong{display:block;font-family:var(--serif);font-weight:400;font-size:1.35rem}
-.drop span{color:var(--muted);font-size:1.02rem}
-
-.pending{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,320px),1fr));gap:24px;margin-top:30px}
-.pcard{background:var(--surface);border:1px solid var(--line);display:flex;flex-direction:column;position:relative}
-.pcard > img{width:100%;aspect-ratio:4/3;object-fit:contain;background:color-mix(in srgb,var(--bg) 70%,var(--line))}
-.pcard .body{padding:18px;display:grid;gap:12px}
-.pcard .remove{position:absolute;top:10px;left:10px;background:var(--surface)}
-.pending-bar{display:flex;gap:12px;justify-content:flex-start;flex-wrap:wrap;align-items:center;margin-top:24px;
-  position:sticky;bottom:0;padding:16px 0 calc(16px + env(safe-area-inset-bottom));background:linear-gradient(to top,var(--bg) 70%,transparent)}
-.pending-bar .count{color:var(--muted);font-size:1rem}
 
 .f{display:grid;gap:6px;min-width:0}
 .f > span{font-size:.86rem;letter-spacing:.1em;color:var(--muted)}
@@ -480,9 +456,7 @@ button{cursor:pointer}
 .f textarea{resize:vertical;min-height:84px;line-height:1.55}
 .f input:focus,.f textarea:focus{outline:none;border-color:var(--accent)}
 .f-row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
-@media (max-width:520px){.form-grid .f-row{grid-template-columns:1fr}}
-.form-grid{display:grid;gap:18px;max-width:720px}
-
+ 
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border:1px solid var(--ink);background:var(--ink);color:var(--bg);
   padding:11px 24px;border-radius:999px;font-size:1.02rem;letter-spacing:.03em;transition:opacity .2s,background .2s;text-decoration:none}
 .btn:hover{opacity:.86}
@@ -491,38 +465,7 @@ button{cursor:pointer}
 .btn.ghost:hover{border-color:var(--ink-2);opacity:1}
 .btn.danger{background:transparent;color:var(--danger);border-color:color-mix(in srgb,var(--danger) 45%,transparent)}
 .btn svg{width:16px;height:16px}
-
-.list{border-top:1px solid var(--line)}
-.row{display:grid;grid-template-columns:76px minmax(0,1fr) auto;gap:18px;align-items:center;padding:14px 0;border-bottom:1px solid var(--line)}
-.row img{width:76px;height:76px;object-fit:cover;background:var(--surface)}
-.row .t{font-family:var(--serif);font-size:1.08rem;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
-.row .m{font-size:.94rem;color:var(--muted)}
-.row .tag{display:inline-block;font-size:.8rem;letter-spacing:.08em;border:1px solid var(--line);padding:0 8px;border-radius:999px;margin-inline-start:8px;color:var(--muted);vertical-align:middle}
-.row .acts{display:flex;gap:6px}
-.row .acts .del:hover{color:var(--danger);border-color:var(--danger)}
-@media (max-width:560px){
-  .row{grid-template-columns:60px minmax(0,1fr);gap:12px}
-  .row img{width:60px;height:60px}
-  .row .acts{grid-column:1/-1;justify-content:flex-end}
-}
-.portrait-edit{display:flex;gap:18px;align-items:center;flex-wrap:wrap}
-.portrait-edit .thumb{width:84px;height:105px;background:var(--surface);border:1px solid var(--line);object-fit:cover;display:grid;place-items:center;color:var(--muted);font-family:var(--serif);font-size:2rem}
-.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:20px}
-.card{border:1px solid var(--line);background:var(--surface);padding:24px;display:flex;flex-direction:column;gap:10px;align-items:flex-start}
-.card h3{font-family:var(--serif);font-weight:400;font-size:1.2rem;margin:0}
-.card p{margin:0 0 8px;color:var(--muted);font-size:1.02rem;flex:1}
-
-/* Dialog */
-dialog{border:0;padding:0;background:var(--surface);color:var(--ink);width:min(600px,calc(100% - 32px));
-  max-height:calc(100vh - 32px);max-height:calc(100dvh - 32px);box-shadow:0 30px 80px rgba(0,0,0,.3)}
-dialog::backdrop{background:rgba(10,9,8,.55);-webkit-backdrop-filter:blur(3px);backdrop-filter:blur(3px)}
-.dlg-head{display:flex;justify-content:space-between;align-items:center;padding:20px 24px;border-bottom:1px solid var(--line)}
-.dlg-head h2{font-family:var(--serif);font-weight:400;font-size:1.35rem;margin:0}
-.dlg-body{padding:22px 24px;display:grid;gap:14px}
-.dlg-body > img{max-height:220px;width:100%;object-fit:contain;background:var(--bg)}
-.dlg-foot{display:flex;gap:10px;padding:0 24px 24px;flex-wrap:wrap}
-.linkish{background:none;border:0;padding:0;color:var(--accent);font-size:1rem;text-decoration:underline;text-underline-offset:3px;justify-self:start}
-
+ 
 /* Toast */
 .toast{position:fixed;bottom:calc(24px + env(safe-area-inset-bottom));left:50%;transform:translate(-50%,20px);z-index:200;
   background:var(--ink);color:var(--bg);padding:12px 22px;border-radius:999px;font-size:1.02rem;opacity:0;pointer-events:none;
@@ -612,6 +555,13 @@ dialog::backdrop{background:rgba(10,9,8,.55);-webkit-backdrop-filter:blur(3px);b
             <span data-i18n="frameText">לכל ציור אפשר להוסיף מסגרת עץ שעופר מכין בעצמו, בעבודת יד.</span>
           </div>
         </div>
+        <div class="frame-note" id="shipNote" hidden>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.6 2.6 3.9 5.6 3.9 9s-1.3 6.4-3.9 9c-2.6-2.6-3.9-5.6-3.9-9s1.3-6.4 3.9-9z"/></svg>
+          <div>
+            <strong data-i18n="shipTitle">משלוח לכל העולם</strong>
+            <span data-i18n="shipText">הציורים נשלחים לכל מקום בארץ ובעולם, ארוזים היטב ועם מעקב. את עלות המשלוח ואת זמני ההגעה עופר יתאם איתכם לפני התשלום.</span>
+          </div>
+        </div>
         <a class="wa-line" id="buyWa" target="_blank" rel="noopener"></a>
       </div>
       <form class="buy-form" id="buyForm" novalidate>
@@ -640,97 +590,6 @@ dialog::backdrop{background:rgba(10,9,8,.55);-webkit-backdrop-filter:blur(3px);b
 </main>
 
 <!-- ===================== ADMIN VIEW ===================== -->
-<main id="viewAdmin" class="admin" hidden>
-  <div class="wrap">
-    <div class="admin-head">
-      <div>
-        <p class="eyebrow">אזור ניהול</p>
-        <h1>ניהול הגלריה</h1>
-        <p class="note">שימו לב: שינויים כאן נשמרים רק בדפדפן הזה ולא מתעדכנים באתר הציבורי. כדי להוסיף או לשנות יצירות באתר עצמו — שלחו את התמונות והפרטים, והם יתווספו לאוסף.</p>
-      </div>
-      <div class="tabs" role="tablist">
-        <button role="tab" data-tab="upload" aria-selected="true">העלאה</button>
-        <button role="tab" data-tab="manage" aria-selected="false">היצירות <span id="worksCount"></span></button>
-        <button role="tab" data-tab="artist" aria-selected="false">פרטי האמן</button>
-        <button role="tab" data-tab="backup" aria-selected="false">גיבוי</button>
-      </div>
-    </div>
-
-    <!-- Upload -->
-    <section class="panel" data-panel="upload">
-      <div class="drop" id="drop" tabindex="0" role="button" aria-label="בחירת תמונות להעלאה">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"><path d="M12 16V4m0 0-4.5 4.5M12 4l4.5 4.5"/><path d="M4 15v3a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-3"/></svg>
-        <strong>גררו לכאן תמונות של יצירות</strong>
-        <span>או לחצו לבחירה מהמכשיר · אפשר כמה תמונות בבת אחת</span>
-      </div>
-      <input type="file" id="fileInput" accept="image/*" multiple hidden>
-      <div class="pending" id="pending"></div>
-      <div class="pending-bar" id="pendingBar" hidden>
-        <button class="btn" id="savePending">שמירה בגלריה</button>
-        <button class="btn ghost" id="cancelPending">ביטול</button>
-        <span class="count" id="pendingCount"></span>
-      </div>
-    </section>
-
-    <!-- Manage -->
-    <section class="panel" data-panel="manage" hidden>
-      <h2>היצירות בגלריה</h2>
-      <p class="note">החצים קובעים את סדר ההצגה. היצירה העליונה מופיעה ראשונה בגלריה.</p>
-      <div class="list" id="adminList"></div>
-    </section>
-
-    <!-- Artist -->
-    <section class="panel" data-panel="artist" hidden>
-      <h2>פרטי האמן</h2>
-      <p class="note">הטקסטים שמופיעים בראש האתר ובאזור "אודות".</p>
-      <form class="form-grid" id="artistForm">
-        <div class="f-row">
-          <label class="f"><span>שם האמן</span><input name="artistName" required></label>
-          <label class="f"><span>שורת תיאור</span><input name="tagline" placeholder="ציור · רישום · הדפס"></label>
-        </div>
-        <label class="f"><span>הסיפור (אודות) — שורה ריקה מתחילה פסקה חדשה</span><textarea name="about" rows="8"></textarea></label>
-        <div class="f-row">
-          <label class="f"><span>מקום / סטודיו</span><input name="location" placeholder="חיפה"></label>
-          <label class="f"><span>אימייל ליצירת קשר</span><input name="email" type="email" dir="ltr" placeholder="name@example.com"></label>
-        </div>
-        <div class="f">
-          <span>תמונת פורטרט</span>
-          <div class="portrait-edit">
-            <div id="portraitThumb"></div>
-            <button type="button" class="btn ghost" id="portraitPick">בחירת תמונה</button>
-            <button type="button" class="linkish" id="portraitRemove">הסרה</button>
-            <input type="file" id="portraitInput" accept="image/*" hidden>
-          </div>
-        </div>
-        <div><button class="btn" type="submit">שמירת פרטים</button></div>
-      </form>
-    </section>
-
-    <!-- Backup -->
-    <section class="panel" data-panel="backup" hidden>
-      <h2>גיבוי ושחזור</h2>
-      <p class="note" id="storageNote">הגלריה נשמרת בזיכרון הדפדפן. מומלץ לייצא גיבוי מדי פעם.</p>
-      <div class="cards">
-        <div class="card">
-          <h3>ייצוא גיבוי</h3>
-          <p>קובץ אחד שמכיל את כל היצירות, התמונות ופרטי האמן.</p>
-          <button class="btn" id="exportBtn">הורדת קובץ גיבוי</button>
-        </div>
-        <div class="card">
-          <h3>שחזור מגיבוי</h3>
-          <p>טעינת קובץ גיבוי תחליף את כל התוכן הנוכחי בגלריה.</p>
-          <button class="btn ghost" id="importBtn">בחירת קובץ גיבוי</button>
-          <input type="file" id="importInput" accept="application/json,.json" hidden>
-        </div>
-        <div class="card">
-          <h3>איפוס מלא</h3>
-          <p>מחיקת כל השינויים וההעלאות, וחזרה לאוסף המקורי של האתר ולפרטי ברירת המחדל.</p>
-          <button class="btn danger" id="resetAll">איפוס הגלריה</button>
-        </div>
-      </div>
-    </section>
-  </div>
-</main>
 
 <footer class="site-footer">
   <div class="wrap">
@@ -751,18 +610,7 @@ dialog::backdrop{background:rgba(10,9,8,.55);-webkit-backdrop-filter:blur(3px);b
 </div>
 
 <!-- Edit dialog -->
-<dialog id="editDlg">
-  <form method="dialog" id="editForm">
-    <div class="dlg-head"><h2>עריכת יצירה</h2><button type="button" class="icon-btn" id="editClose" aria-label="סגירה"></button></div>
-    <div class="dlg-body" id="editBody"></div>
-    <div class="dlg-foot">
-      <button class="btn" type="submit">שמירה</button>
-      <button class="btn ghost" type="button" id="editCancel">ביטול</button>
-    </div>
-  </form>
-</dialog>
 
-<datalist id="techList"></datalist>
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
 <script>
@@ -786,7 +634,7 @@ const I18N = {
     heroEyebrow: 'גלריה · אוסף עבודות', worksLabel: 'יצירות', filtersLabel: 'סינון לפי נושא', loading: 'מכין את הגלריה…',
     subj: { land: 'נופים ומקומות', people: 'דמויות ודיוקנאות', animals: 'בעלי חיים', still: 'טבע דומם', flowers: 'פרחים וצמחים' },
     a11y: 'הצהרת נגישות', zoomHint: 'הקשה כפולה או צביטה להגדלה',
-    allWorks: 'כל העבודות', roomsEyebrow: 'הגלריה לפי נושא', backRooms: 'כל הנושאים', nPaint: n => `${n} ציורים`, openFull: 'פתיחה בתצוגה מלאה',
+    allWorks: 'כל העבודות', newTag: 'חדש', soldTag: 'נמכר', roomsEyebrow: 'הגלריה לפי נושא', backRooms: 'כל הנושאים', nPaint: n => `${n} ציורים`, openFull: 'פתיחה בתצוגה מלאה',
     heroCount: n => ` · ${n} ציורים`, heroToGallery: 'לגלריה', heroCommission: 'להזמנת ציור', waBtn: 'וואטסאפ', workPage: 'לדף הציור ולשיתוף ←', waPrefer: 'מעדיפים וואטסאפ?', waSend: 'שלחו הודעה',
     waMsg: (t, n, url) => `שלום, ראיתי באתר של עופר ממן את הציור "${t}" (מס׳ ${n}) ואשמח לפרטים.\n${url}`,
     waGeneral: 'שלום, הגעתי מהאתר של עופר ממן ואשמח לפרטים על הציורים.',
@@ -800,6 +648,7 @@ const I18N = {
     buyEyebrow: 'רכישה והזמנה', buyTitle: 'מעוניינים ביצירה?',
     buyP1: 'כל העבודות בגלריה הן עבודות מקוריות, רובן ציורי שמן על קנבס. אפשר לפנות לגבי רכישה של יצירה מהגלריה, או לגבי ציור בהזמנה אישית.',
     buyP2: 'ממלאים את הפרטים, והפנייה נשלחת במייל ישירות לעופר. הוא יחזור אליכם עם כל הפרטים.',
+    shipTitle: 'משלוח לכל העולם', shipText: 'הציורים נשלחים לכל מקום בארץ ובעולם, ארוזים היטב ועם מעקב. את עלות המשלוח ואת זמני ההגעה עופר יתאם איתכם לפני התשלום.',
     frameTitle: 'מסגרת עץ בעבודת יד', frameText: 'לכל ציור אפשר להוסיף מסגרת עץ שעופר מכין בעצמו, בעבודת יד.',
     fName: 'שם מלא *', fPhone: 'טלפון', fEmail: 'אימייל', fWork: 'היצירה שמעניינת אתכם',
     fFrame: 'מעוניין/ת גם במסגרת עץ בעבודת יד', fMsg: 'הודעה', fMsgPh: 'שאלות, מידות מבוקשות, איסוף או משלוח…', fSend: 'שליחת פנייה',
@@ -820,7 +669,7 @@ const I18N = {
     heroEyebrow: 'Gallery · The collection', worksLabel: 'Works', filtersLabel: 'Filter by subject', loading: 'Loading the gallery…',
     subj: { land: 'Landscapes & places', people: 'Figures & portraits', animals: 'Animals', still: 'Still life', flowers: 'Flowers & plants' },
     a11y: 'Accessibility', zoomHint: 'Double-tap or pinch to zoom',
-    allWorks: 'All works', roomsEyebrow: 'The gallery by subject', backRooms: 'All subjects', nPaint: n => `${n} paintings`, openFull: 'view full size',
+    allWorks: 'All works', newTag: 'New', soldTag: 'Sold', roomsEyebrow: 'The gallery by subject', backRooms: 'All subjects', nPaint: n => `${n} paintings`, openFull: 'view full size',
     heroCount: n => ` · ${n} paintings`, heroToGallery: 'View the gallery', heroCommission: 'Order a Custom Painting', waBtn: 'WhatsApp', workPage: 'Open the painting’s page →', waPrefer: 'Prefer WhatsApp?', waSend: 'Send a message',
     waMsg: (t, n, url) => `Hello Ofer, I came across your painting "${t}" (No. ${n}) on your website and would love to know more about it.\n${url}`,
     waGeneral: 'Hello Ofer, I came across your website and would love to know more about your paintings.',
@@ -834,6 +683,7 @@ const I18N = {
     buyEyebrow: 'Buy a painting or order a custom one', buyTitle: 'Interested in a painting?',
     buyP1: 'Every work in the gallery is an original, most of them oil on canvas. You are welcome to ask about any painting you see here, or about ordering a custom painting.',
     buyP2: 'Leave your details and your message will go straight to Ofer, who will get back to you personally.',
+    shipTitle: 'Worldwide shipping', shipText: 'Paintings can be shipped anywhere in Israel or around the world, carefully packed and fully tracked. Ofer will confirm the shipping cost and delivery time with you before you pay.',
     frameTitle: 'Handmade wooden frame', frameText: 'Any painting can be fitted with a wooden frame, made by hand by Ofer himself.',
     fName: 'Full name *', fPhone: 'Phone', fEmail: 'Email', fWork: 'Which painting?',
     fFrame: 'I’d also like a handmade wooden frame', fMsg: 'Message', fMsgPh: 'Questions, preferred size, collection or delivery…', fSend: 'Send message',
@@ -981,53 +831,27 @@ const DEFAULTS = {
 let site = { ...DEFAULTS };
 let works = [];
 let filter = null;                 // null = the subject "rooms"; otherwise 'all' or a subject
-let pending = [];
 
 const sorted = () => [...works].sort((a, b) => b.order - a.order);
 const visible = () => sorted().filter(w => !filter || filter === 'all' || w.subject === filter);
 const SUBJECTS = ['land', 'people', 'animals', 'still', 'flowers'];
+const NEW_WORKS = [61, 62, 63, 65, 66, 67];       // shown with a small "new" tag
+const webpOf = (w, dir) => w.builtin && /\.jpg$/i.test(w.src) ? 'works/' + dir + w.src.split('/').pop().replace(/\.jpg$/i, '.webp') : '';
 const ROOM_COVER = { land: 2, people: 4, animals: 36, still: 5, flowers: 6 };   // the painting on each subject's card
 const ROOM_ALL = [59, 55, 11, 46];                                               // the four on the "all works" card
-const maxOrder = () => works.reduce((m, w) => Math.max(m, w.order), 0);
 
 async function saveSite(){ await DB.put('settings', { key: 'site', value: site }); }
-async function saveWork(w){
-  try { await DB.put('works', w); }
-  catch (e){ toast('אין מספיק מקום אחסון בדפדפן. נסו תמונות קטנות יותר.'); throw e; }
-}
 
 /* =========================================================
    Image processing
    ========================================================= */
-function readFile(file){
-  return new Promise((res, rej) => { const r = new FileReader(); r.onload = () => res(r.result); r.onerror = () => rej(r.error); r.readAsDataURL(file); });
-}
-function loadImage(src){
-  return new Promise((res, rej) => { const i = new Image(); i.onload = () => res(i); i.onerror = rej; i.src = src; });
-}
 /** Downscale an image to `max` px on the long edge, as JPEG. */
-function resize(img, max, q = .86){
-  const s = Math.min(1, max / Math.max(img.naturalWidth, img.naturalHeight));
-  const w = Math.round(img.naturalWidth * s), h = Math.round(img.naturalHeight * s);
-  const c = document.createElement('canvas'); c.width = w; c.height = h;
-  const x = c.getContext('2d');
-  x.fillStyle = '#ffffff'; x.fillRect(0, 0, w, h);        // flatten transparent PNGs
-  x.imageSmoothingQuality = 'high';
-  x.drawImage(img, 0, 0, w, h);
-  return { src: c.toDataURL('image/jpeg', q), w, h };
-}
-async function processSource(dataUrl){
-  const img = await loadImage(dataUrl);
-  const full = resize(img, 2400, .88);
-  const thumb = resize(img, 900, .82);
-  return { src: full.src, thumb: thumb.src, w: full.w, h: full.h };
-}
 
 /* =========================================================
    The collection — photos live in works/ (full size) and works/thumbs/
    To add/rename built-in works: edit this list and bump COLLECTION_VERSION.
    ========================================================= */
-const COLLECTION_VERSION = 15;
+const COLLECTION_VERSION = 16;
 const DEFAULT_TECHNIQUE = 'שמן על קנבס';
 // Purchase inquiries are sent by e-mail to this address. Empty = the purchase section stays hidden.
 const CONTACT_EMAIL = 'contact@ofermaman.com';          // shown on the site (Cloudflare Email Routing → forwards to the family)
@@ -1045,8 +869,19 @@ const waLink = w => {
 };
 const sizeOf = w => w.dimensions ? (/\d$/.test(w.dimensions) ? `\u2066${w.dimensions}\u2069 ${L().cm}` : w.dimensions) : '';
 const COLLECTION = [
-  // Order here = order on the site (n stays the catalogue number). The vineyard opens the gallery.
+  // Order here = order on the site (n stays the catalogue number). The vineyard opens the gallery, then the newest works.
   { n: 2, file:'02-vineyard-hills.jpg', title:'כרם ובית בגבעות', en:'Vineyard and House in the Hills', w:1345, h:1809, year:'2025', cat:127, subject:'land' },
+  { n:70, file:'70-western-wall.jpg', title:'הכותל המערבי', en:'The Western Wall', w:1800, h:1238, subject:'land', year:'2026' },
+  { n:69, file:'69-rabbi-shtreimel.jpg', title:'רב בשטריימל', en:'Rabbi in a Shtreimel', w:940, h:1335, subject:'people', year:'2026' },
+  { n:68, file:'68-shofar.jpg', title:'תקיעת שופר', en:'Blowing the Shofar', w:1474, h:1096, subject:'people', year:'2025' },
+  { n:64, file:'64-doorway-kiss.jpg', title:'נשיקה בפתח', en:'A Kiss in the Doorway', w:1138, h:1761, subject:'people', year:'2025' },
+  { n:65, file:'65-stone-alley-boy.jpg', title:'ילד בסמטת אבן', en:'Boy in a Stone Alley', w:1458, h:1644, subject:'land', year:'2025' },
+  { n:66, file:'66-blue-veil-prayer.jpg', title:'מתפללת במעטה כחול', en:'Woman Praying in a Blue Veil', w:1350, h:1800, subject:'people', year:'2024' },
+  { n:67, file:'67-prayer-window.jpg', title:'תפילה מול החלון', en:'Prayer at the Window', w:1215, h:1700, subject:'people', year:'2026' },
+  { n:61, file:'61-rain-cafe-sketch.jpg', title:'גשם ליד בית הקפה — רישום', en:'Rain by the Café — Sketch', w:1279, h:1661, technique:'רישום בעיפרון', subject:'people', year:'2024' },
+  { n:62, file:'62-old-woman-cat-sketch.jpg', title:'הזקנה והחתול בחלון — רישום', en:'Old Woman and Cat at the Window — Sketch', w:1193, h:1651, technique:'רישום בעיפרון', subject:'people', year:'2024' },
+  { n:63, file:'63-mother-child-sketch.jpg', title:'אם וילד — רישום', en:'Mother and Child — Sketch', w:1364, h:1800, technique:'רישום בעיפרון', subject:'people', year:'2023' },
+  { n:60, file:'60-wide-hat-sketch.jpg', title:'אישה בכובע רחב — רישום', en:'Woman in a Wide Hat — Sketch', w:1228, h:1764, technique:'רישום בעיפרון', subject:'people', year:'2023' },
   { n:36, file:'36-lion-lioness.jpg', title:'אריה ולביאה', en:'Lion and Lioness', w:968, h:1344, subject:'animals', year:'2025' },
   { n: 3, file:'03-three-sheep.jpg', title:'שלוש כבשים', en:'Three Sheep', w:786, h:977, subject:'animals', year:'2023' },
   { n: 4, file:'04-dancer.jpg', title:'רקדנית', en:'Dancer', w:921, h:1322, year:'2025', cat:136, subject:'people' },
@@ -1104,18 +939,7 @@ const COLLECTION = [
   { n:56, file:'56-sunset-trees.jpg', title:'שקיעה וחמישה עצים', en:'Five Trees at Sunset', w:1826, h:1170, subject:'land', year:'2026' },
   { n:57, file:'57-teapot-pear.jpg', title:'קומקום ואגס', en:'Teapot and Pear', w:1140, h:1488, technique:'רישום בעפרונות צבעוניים', subject:'still', year:'2024' },
   { n:58, file:'58-autumn-road.jpg', title:'דרך כפרית בסתיו', en:'Country Road in Autumn', w:1144, h:1471, subject:'land', year:'2026' },
-  { n:59, file:'59-sailboats-sunset.jpg', title:'סירות מפרש בשקיעה', en:'Sailboats at Sunset', w:1791, h:1210, subject:'land', year:'2026' },
-  { n:60, file:'60-wide-hat-sketch.jpg', title:'אישה בכובע רחב — רישום', en:'Woman in a Wide Hat — Sketch', w:1228, h:1764, technique:'רישום בעיפרון', subject:'people', year:'2023' },
-  { n:61, file:'61-rain-cafe-sketch.jpg', title:'גשם ליד בית הקפה — רישום', en:'Rain by the Café — Sketch', w:1279, h:1661, technique:'רישום בעיפרון', subject:'people', year:'2024' },
-  { n:62, file:'62-old-woman-cat-sketch.jpg', title:'הזקנה והחתול בחלון — רישום', en:'Old Woman and Cat at the Window — Sketch', w:1193, h:1651, technique:'רישום בעיפרון', subject:'people', year:'2024' },
-  { n:63, file:'63-mother-child-sketch.jpg', title:'אם וילד — רישום', en:'Mother and Child — Sketch', w:1364, h:1800, technique:'רישום בעיפרון', subject:'people', year:'2023' },
-  { n:64, file:'64-doorway-kiss.jpg', title:'נשיקה בפתח', en:'A Kiss in the Doorway', w:1138, h:1761, subject:'people', year:'2025' },
-  { n:65, file:'65-stone-alley-boy.jpg', title:'ילד בסמטת אבן', en:'Boy in a Stone Alley', w:1458, h:1644, subject:'land', year:'2025' },
-  { n:66, file:'66-blue-veil-prayer.jpg', title:'מתפללת במעטה כחול', en:'Woman Praying in a Blue Veil', w:1350, h:1800, subject:'people', year:'2024' },
-  { n:67, file:'67-prayer-window.jpg', title:'תפילה מול החלון', en:'Prayer at the Window', w:1215, h:1700, subject:'people', year:'2026' },
-  { n:68, file:'68-shofar.jpg', title:'תקיעת שופר', en:'Blowing the Shofar', w:1474, h:1096, subject:'people', year:'2025' },
-  { n:69, file:'69-rabbi-shtreimel.jpg', title:'רב בשטריימל', en:'Rabbi in a Shtreimel', w:940, h:1335, subject:'people', year:'2026' },
-  { n:70, file:'70-western-wall.jpg', title:'הכותל המערבי', en:'The Western Wall', w:1800, h:1238, subject:'land', year:'2026' }
+  { n:59, file:'59-sailboats-sunset.jpg', title:'סירות מפרש בשקיעה', en:'Sailboats at Sunset', w:1791, h:1210, subject:'land', year:'2026' }
 ];
 
 async function seedCollection(){
@@ -1127,7 +951,7 @@ async function seedCollection(){
     id: 'work-' + String(c.n).padStart(2, '0'), n: c.n, title: c.title,
     cat: c.cat || null, year: c.year || '', technique: c.technique || DEFAULT_TECHNIQUE, dimensions: c.dimensions || '', description: c.description || '',
     src: 'works/' + c.file, thumb: 'works/thumbs/' + c.file, w: c.w, h: c.h, subject: c.subject || '',
-    framed: (c.framed || []).map(f => 'works/framed/' + f),
+    framed: (c.framed || []).map(f => 'works/framed/' + f), sold: !!c.sold,      // add sold:true to a COLLECTION entry to mark it
     order: COLLECTION.length - idx, builtin: true, createdAt: Date.now()
   }));
   await DB.putMany('works', items);
@@ -1148,9 +972,7 @@ function renderAll(){
   $('#heroTagline').textContent = siteText('tagline');
   $('#footerText').textContent = `© ${new Date().getFullYear()} ${name} · ${L().rights}`;
   $$('.spot').forEach(b => { const w = works.find(x => x.n === +b.dataset.n); if (w){ b.querySelector('span').textContent = titleOf(w); b.setAttribute('aria-label', titleOf(w)); } });
-  renderRooms(); renderFilters(); renderGrid(); renderHeroArt(); renderAbout(); renderTechList(); renderBuy();
-  if (!$('#viewAdmin').hidden){ renderAdminList(); }
-  $('#worksCount').textContent = works.length ? `(${works.length})` : '';
+  renderRooms(); renderFilters(); renderGrid(); renderHeroArt(); renderAbout(); renderBuy();
 }
 
 function renderFilters(){
@@ -1172,7 +994,7 @@ function renderRooms(){
   const card = (k, inner, n, label) =>
     `<button class="room" type="button" data-room="${k}" aria-label="${esc(label)} — ${T.nPaint(n)}"><span class="room-img${k === 'all' ? ' quad' : ''}">${inner}</span>` +
     `<span class="room-t">${esc(label)}</span><span class="room-n">${T.nPaint(n)}</span></button>`;
-  const img = w => w ? `<img src="${w.thumb || w.src}" alt="" loading="lazy" decoding="async">` : '';
+  const img = w => w ? `<img src="${webpOf(w, 'small/') || w.thumb || w.src}" alt="" loading="lazy" decoding="async">` : '';
   const present = SUBJECTS.filter(k => works.some(w => w.subject === k));
   $('#rooms').innerHTML = present.map(k => {
     const list = sorted().filter(w => w.subject === k);
@@ -1193,7 +1015,7 @@ function renderGrid(){
   const list = visible(), grid = $('#grid');
   if (!filter && works.length){ grid.innerHTML = ''; return; }          // the rooms are showing
   if (!works.length){
-    grid.innerHTML = `<div class="empty" style="flex:1"><p>הגלריה עדיין ריקה.</p><button class="btn" data-go="admin">העלאת יצירה ראשונה</button></div>`;
+    grid.innerHTML = `<div class="empty" style="flex:1"><p>הגלריה עדיין ריקה.</p></div>`;
     return;
   }
   // Masonry that keeps reading order: each work goes into the currently shortest column,
@@ -1205,7 +1027,7 @@ function renderGrid(){
     c.h += (w.h && w.w ? w.h / w.w : 1.25) + 0.22;            // image + caption, in column widths
     c.html += `
     <figure class="work pre" tabindex="0" role="button" data-idx="${i}" aria-label="${esc(titleOf(w))} — ${L().openFull}">
-      <div class="frame"><img src="${w.thumb || w.src}" alt="${esc(titleOf(w))}" width="${w.w || ''}" height="${w.h || ''}" loading="lazy" decoding="async"></div>
+      <div class="frame"><img src="${webpOf(w, 'thumbs/') || w.thumb || w.src}"${webpOf(w, 'small/') ? ` srcset="${webpOf(w, 'small/')} 520w, ${webpOf(w, 'thumbs/')} 900w" sizes="(max-width:899px) 46vw, 30vw"` : ''} alt="${esc(titleOf(w))}" width="${w.w || ''}" height="${w.h || ''}" loading="lazy" decoding="async">${w.sold ? `<span class="new-tag sold-tag">${L().soldTag}</span>` : NEW_WORKS.includes(w.n) ? `<span class="new-tag">${L().newTag}</span>` : ''}</div>
       <figcaption><span class="t">${esc(titleOf(w))}</span><span class="m">${esc(metaLine(w))}${w.dimensions ? `<span class="sz"> · ${esc(sizeOf(w))}</span>` : ''}</span></figcaption>
     </figure>`;
   });
@@ -1250,7 +1072,7 @@ function renderHeroArt(){
   const order = []; for (let k = 0; k < 7; k++) for (let i = k; i < list.length; i += 7) order.push(list[i]);
   const tiles = [...order, ...order.slice().reverse()].slice(0, 96);
   $('#heroTiles').innerHTML = tiles.map(w => {
-    const src = w.builtin ? 'works/tiles/' + w.src.split('/').pop() : (w.thumb || w.src);
+    const src = w.builtin ? webpOf(w, 'tiles/') : (w.thumb || w.src);
     return `<img src="${src}" alt="" width="${w.w || ''}" height="${w.h || ''}" decoding="async">`;
   }).join('');                                    // tiles show as soon as they load (no fade: it delayed the page's speed score)
 }
@@ -1326,11 +1148,6 @@ async function sendInquiry(form){
   }
 }
 
-function renderTechList(){
-  const base = ['שמן על בד', 'אקריליק על בד', 'צבעי מים', 'גואש על נייר', 'פחם על נייר', 'עיפרון', 'טכניקה מעורבת', 'הדפס', 'פסל'];
-  const all = [...new Set([...works.map(w => w.technique).filter(Boolean), ...base])];
-  $('#techList').innerHTML = all.map(t => `<option value="${esc(t)}">`).join('');
-}
 
 /* =========================================================
    Lightbox
@@ -1375,7 +1192,7 @@ const LB = {
     const w = this.list[this.i], img = this.img;
     img.style.opacity = 0;
     img.onload = () => { img.style.opacity = 1; };
-    img.src = w.src; img.alt = titleOf(w);
+    img.src = webpOf(w, '') || w.src; img.alt = titleOf(w);
     const views = [w.src, ...(w.framed || [])];
     if (img.complete) img.style.opacity = 1;
     // numbers kept left-to-right (as Ofer writes them: 41.5 × 29.5) inside the Hebrew line
@@ -1392,170 +1209,10 @@ const LB = {
       ${pageOf(w) ? `<a class="lb-page" href="${pageOf(w)}${isEn() ? '?lang=en' : ''}">${T.workPage}</a>` : ''}`;
     $('#lbInfo').scrollTop = 0;
     // Preload neighbours for instant navigation
-    [1, -1].forEach(d => { const n = this.list[(this.i + d + this.list.length) % this.list.length]; if (n) new Image().src = n.src; });
+    [1, -1].forEach(d => { const n = this.list[(this.i + d + this.list.length) % this.list.length]; if (n) new Image().src = webpOf(n, '') || n.src; });
   },
   step(d){ if (this.list.length < 2 || Z.s > 1) return; this.i = (this.i + d + this.list.length) % this.list.length; this.show(); }
 };
-
-/* =========================================================
-   Admin — upload
-   ========================================================= */
-function fieldsHTML(o){
-  return `
-    <label class="f"><span>כותרת</span><input data-f="title" value="${esc(o.title)}" required></label>
-    <div class="f-row">
-      <label class="f"><span>שנה</span><input data-f="year" inputmode="numeric" value="${esc(o.year)}"></label>
-      <label class="f"><span>מידות</span><input data-f="dimensions" value="${esc(o.dimensions)}" placeholder="60×80 ס״מ"></label>
-    </div>
-    <label class="f"><span>טכניקה / חומרים</span><input data-f="technique" list="techList" value="${esc(o.technique)}" placeholder="שמן על בד"></label>
-    <label class="f"><span>תיאור קצר</span><textarea data-f="description" rows="3" placeholder="כמה מילים על היצירה…">${esc(o.description)}</textarea></label>`;
-}
-
-async function handleFiles(fileList){
-  const files = [...fileList].filter(f => f.type.startsWith('image/'));
-  if (!files.length){ toast('לא נמצאו קבצי תמונה'); return; }
-  toast(files.length > 1 ? `מעבד ${files.length} תמונות…` : 'מעבד תמונה…');
-  for (const file of files){
-    try {
-      const data = await processSource(await readFile(file));
-      pending.push({ pid: uid(), ...data, title: file.name.replace(/\.[^.]+$/, '').replace(/[_-]+/g, ' '),
-                     year: String(new Date().getFullYear()), technique: '', dimensions: '', description: '' });
-      renderPending();
-    } catch { toast(`לא הצלחתי לקרוא את ${file.name}`); }
-  }
-  navigator.storage?.persist?.();
-}
-
-function renderPending(){
-  $('#pending').innerHTML = pending.map(p => `
-    <article class="pcard" data-pid="${p.pid}">
-      <img src="${p.thumb}" alt="">
-      <button class="icon-btn remove" data-remove="${p.pid}" aria-label="הסרה">${ICON.close}</button>
-      <div class="body">${fieldsHTML(p)}</div>
-    </article>`).join('');
-  $('#pendingBar').hidden = !pending.length;
-  $('#pendingCount').textContent = pending.length === 1 ? 'יצירה אחת ממתינה' : `${pending.length} יצירות ממתינות`;
-}
-
-async function savePending(){
-  if (pending.some(p => !p.title.trim())){ toast('לכל יצירה צריך כותרת'); return; }
-  let o = maxOrder();
-  const toSave = pending.map(p => { const { pid, ...rest } = p; return { id: uid(), ...rest, title: p.title.trim(), order: ++o, createdAt: Date.now() }; });
-  try { await DB.putMany('works', toSave); }
-  catch { toast('אין מספיק מקום אחסון בדפדפן'); return; }
-  works.push(...toSave);
-  const n = pending.length; pending = []; renderPending(); renderAll();
-  toast(n === 1 ? 'היצירה נוספה לגלריה' : `${n} יצירות נוספו לגלריה`);
-}
-
-/* =========================================================
-   Admin — manage list + edit dialog
-   ========================================================= */
-function renderAdminList(){
-  const list = sorted();
-  $('#adminList').innerHTML = list.length ? list.map((w, i) => `
-    <div class="row" data-id="${w.id}">
-      <img src="${w.thumb || w.src}" alt="">
-      <div style="min-width:0">
-        <div class="t">${esc(w.title)}${w.n ? `<span class="tag">מס׳ ${w.n}</span>` : ''}</div>
-        <div class="m">${esc(metaLine(w)) || '—'}</div>
-      </div>
-      <div class="acts">
-        <button class="icon-btn" data-act="up" aria-label="הזזה למעלה" ${i === 0 ? 'disabled style="opacity:.3"' : ''}>${ICON.up}</button>
-        <button class="icon-btn" data-act="down" aria-label="הזזה למטה" ${i === list.length - 1 ? 'disabled style="opacity:.3"' : ''}>${ICON.down}</button>
-        <button class="icon-btn" data-act="edit" aria-label="עריכה">${ICON.edit}</button>
-        <button class="icon-btn del" data-act="del" aria-label="מחיקה">${ICON.trash}</button>
-      </div>
-    </div>`).join('') : '<p class="note" style="padding:20px 0">אין עדיין יצירות. אפשר להעלות בלשונית "העלאה".</p>';
-}
-
-let editing = null, editNewImage = null;
-function openEdit(w){
-  editing = w; editNewImage = null;
-  $('#editBody').innerHTML = `
-    <img id="editPreview" src="${w.thumb || w.src}" alt="">
-    <button type="button" class="linkish" id="replaceImg">החלפת התמונה</button>
-    <input type="file" id="replaceInput" accept="image/*" hidden>
-    ${fieldsHTML(w)}`;
-  $('#editDlg').showModal();
-}
-async function saveEdit(){
-  const vals = {};
-  $$('[data-f]', $('#editBody')).forEach(el => vals[el.dataset.f] = el.value.trim());
-  if (!vals.title){ toast('צריך כותרת'); return false; }
-  Object.assign(editing, vals, editNewImage || {});
-  await saveWork(editing);
-  renderAll(); toast('השינויים נשמרו');
-  return true;
-}
-async function moveWork(id, dir){
-  const list = sorted(), i = list.findIndex(w => w.id === id), j = i + dir;
-  if (j < 0 || j >= list.length) return;
-  const a = list[i], b = list[j];
-  [a.order, b.order] = [b.order, a.order];
-  await DB.putMany('works', [a, b]);
-  renderAll();
-}
-async function deleteWork(id){
-  const w = works.find(x => x.id === id);
-  if (!w || !confirm(`למחוק את "${w.title}" מהגלריה?`)) return;
-  await DB.del('works', id);
-  works = works.filter(x => x.id !== id);
-  renderAll(); toast('היצירה נמחקה');
-}
-
-/* =========================================================
-   Admin — artist details
-   ========================================================= */
-let portraitDraft = null;
-function fillArtistForm(){
-  const f = $('#artistForm');
-  ['artistName', 'tagline', 'about', 'location', 'email'].forEach(k => f.elements[k].value = site[k] || '');
-  portraitDraft = site.portrait;
-  renderPortraitThumb();
-}
-function renderPortraitThumb(){
-  $('#portraitThumb').innerHTML = portraitDraft
-    ? `<img class="thumb" src="${portraitDraft}" alt="">`
-    : `<div class="thumb">${esc((site.artistName || '·').charAt(0))}</div>`;
-  $('#portraitRemove').hidden = !portraitDraft;
-}
-
-/* =========================================================
-   Admin — backup
-   ========================================================= */
-async function exportBackup(){
-  const data = JSON.stringify({ app: 'art-gallery', version: 1, exportedAt: new Date().toISOString(), site, works });
-  const a = document.createElement('a');
-  a.href = URL.createObjectURL(new Blob([data], { type: 'application/json' }));
-  a.download = `gallery-backup-${new Date().toISOString().slice(0, 10)}.json`;
-  document.body.appendChild(a); a.click(); a.remove();
-  setTimeout(() => URL.revokeObjectURL(a.href), 2000);
-  toast('קובץ הגיבוי הורד');
-}
-async function importBackup(file){
-  try {
-    const data = JSON.parse(await file.text());
-    if (data.app !== 'art-gallery' || !Array.isArray(data.works)) throw new Error('bad');
-    if (!confirm(`לשחזר ${data.works.length} יצירות? התוכן הנוכחי יוחלף.`)) return;
-    await DB.clear('works');
-    const okSrc = s => typeof s === 'string' && (s.startsWith('data:image/') || /^works\/[\w.\/-]+$/.test(s));
-    const clean = data.works.filter(w => w && w.id && okSrc(w.src) && (!w.thumb || okSrc(w.thumb)));
-    await DB.putMany('works', clean);
-    works = clean;
-    site = { ...DEFAULTS, ...data.site, seeded: true, collection: COLLECTION_VERSION };
-    if (site.portrait && !okSrc(site.portrait)) site.portrait = '';
-    await saveSite();
-    fillArtistForm(); renderAll(); toast('הגלריה שוחזרה מהגיבוי');
-  } catch { toast('הקובץ אינו גיבוי תקין של הגלריה'); }
-}
-async function showStorage(){
-  const est = await navigator.storage?.estimate?.().catch(() => null);
-  if (est?.usage != null){
-    const mb = n => (n / 1048576).toFixed(1);
-    $('#storageNote').textContent = `הגלריה נשמרת בזיכרון הדפדפן (בשימוש כרגע: ${mb(est.usage)} MB). מומלץ לייצא גיבוי מדי פעם.`;
-  }
-}
 
 /* =========================================================
    Routing & navigation
@@ -1563,23 +1220,14 @@ async function showStorage(){
 let currentView = null;
 function route(){
   if (LB.active) LB.close(true);
-  const admin = location.hash === '#admin', view = admin ? 'admin' : 'main';
+  const view = 'main';
   if (view === currentView) return;              // same view (e.g. lightbox history step) — keep scroll position
   currentView = view;
-  $('#viewMain').hidden = admin; $('#viewAdmin').hidden = !admin;
-  if (admin){ renderAdminList(); fillArtistForm(); showStorage(); }
   window.scrollTo(0, 0);
 }
 function go(target){
-  if (target === 'admin'){ if (location.hash !== '#admin') location.hash = 'admin'; else window.scrollTo(0, 0); return; }
-  if (location.hash === '#admin'){ history.pushState('', '', location.pathname + location.search); route(); }
   if (target === 'home') window.scrollTo({ top: 0, behavior: 'smooth' });
   else { const el = document.getElementById(target); const y = el.getBoundingClientRect().top + scrollY - 70; window.scrollTo({ top: y, behavior: 'smooth' }); }
-}
-function setTab(name){
-  $$('.tabs [data-tab]').forEach(b => b.setAttribute('aria-selected', b.dataset.tab === name));
-  $$('[data-panel]').forEach(p => p.hidden = p.dataset.panel !== name);
-  if (name === 'backup') showStorage();
 }
 
 /* =========================================================
@@ -1698,82 +1346,6 @@ function bindEvents(){
   LB.img.addEventListener('mousedown', e => { if (Z.s > 1){ e.preventDefault(); md = { x: e.clientX, y: e.clientY, ox: Z.x, oy: Z.y }; } });
   addEventListener('mousemove', e => { if (md) zoomSet(Z.s, md.ox + e.clientX - md.x, md.oy + e.clientY - md.y); });
   addEventListener('mouseup', () => { md = null; });
-
-  // Admin tabs
-  $('.tabs').addEventListener('click', e => { const b = e.target.closest('[data-tab]'); if (b) setTab(b.dataset.tab); });
-
-  // Upload
-  const drop = $('#drop'), fi = $('#fileInput');
-  drop.addEventListener('click', () => fi.click());
-  drop.addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' '){ e.preventDefault(); fi.click(); } });
-  fi.addEventListener('change', () => { handleFiles(fi.files); fi.value = ''; });
-  ['dragenter', 'dragover'].forEach(ev => drop.addEventListener(ev, e => { e.preventDefault(); drop.classList.add('over'); }));
-  ['dragleave', 'drop'].forEach(ev => drop.addEventListener(ev, e => { e.preventDefault(); drop.classList.remove('over'); }));
-  drop.addEventListener('drop', e => handleFiles(e.dataTransfer.files));
-  // Stop the browser from opening a file dropped outside the zone
-  ['dragover', 'drop'].forEach(ev => addEventListener(ev, e => { if (!e.target.closest?.('#drop')) e.preventDefault(); }));
-
-  $('#pending').addEventListener('input', e => {
-    const card = e.target.closest('[data-pid]'), f = e.target.dataset.f; if (!card || !f) return;
-    const p = pending.find(x => x.pid === card.dataset.pid); if (p) p[f] = e.target.value;
-  });
-  $('#pending').addEventListener('click', e => {
-    const r = e.target.closest('[data-remove]'); if (!r) return;
-    pending = pending.filter(p => p.pid !== r.dataset.remove); renderPending();
-  });
-  $('#savePending').addEventListener('click', savePending);
-  $('#cancelPending').addEventListener('click', () => { pending = []; renderPending(); });
-
-  // Manage list
-  $('#adminList').addEventListener('click', e => {
-    const b = e.target.closest('[data-act]'); if (!b) return;
-    const id = b.closest('[data-id]').dataset.id, w = works.find(x => x.id === id);
-    ({ up: () => moveWork(id, -1), down: () => moveWork(id, 1), edit: () => openEdit(w), del: () => deleteWork(id) })[b.dataset.act]();
-  });
-
-  // Edit dialog
-  const dlg = $('#editDlg');
-  $('#editClose').innerHTML = ICON.close;
-  $('#editClose').addEventListener('click', () => dlg.close());
-  $('#editCancel').addEventListener('click', () => dlg.close());
-  $('#editForm').addEventListener('submit', async e => { e.preventDefault(); if (await saveEdit()) dlg.close(); });
-  dlg.addEventListener('click', e => {
-    if (e.target === dlg) dlg.close();
-    if (e.target.id === 'replaceImg') $('#replaceInput').click();
-  });
-  dlg.addEventListener('change', async e => {
-    if (e.target.id !== 'replaceInput' || !e.target.files[0]) return;
-    try { editNewImage = await processSource(await readFile(e.target.files[0])); $('#editPreview').src = editNewImage.thumb; }
-    catch { toast('לא הצלחתי לקרוא את התמונה'); }
-  });
-
-  // Artist form
-  $('#artistForm').addEventListener('submit', async e => {
-    e.preventDefault();
-    const f = e.target;
-    ['artistName', 'tagline', 'about', 'location', 'email'].forEach(k => site[k] = f.elements[k].value.trim());
-    site.portrait = portraitDraft || '';
-    try { await saveSite(); } catch { toast('אין מספיק מקום אחסון'); return; }
-    renderAll(); renderPortraitThumb(); toast('פרטי האמן נשמרו');
-  });
-  $('#portraitPick').addEventListener('click', () => $('#portraitInput').click());
-  $('#portraitInput').addEventListener('change', async e => {
-    const file = e.target.files[0]; e.target.value = ''; if (!file) return;
-    try { const img = await loadImage(await readFile(file)); portraitDraft = resize(img, 1000, .86).src; renderPortraitThumb(); toast('לחצו "שמירת פרטים" כדי לעדכן'); }
-    catch { toast('לא הצלחתי לקרוא את התמונה'); }
-  });
-  $('#portraitRemove').addEventListener('click', () => { portraitDraft = ''; renderPortraitThumb(); });
-
-  // Backup
-  $('#exportBtn').addEventListener('click', exportBackup);
-  $('#importBtn').addEventListener('click', () => $('#importInput').click());
-  $('#importInput').addEventListener('change', e => { const f = e.target.files[0]; e.target.value = ''; if (f) importBackup(f); });
-  $('#resetAll').addEventListener('click', async () => {
-    if (!confirm('למחוק את כל השינויים וההעלאות ולחזור לאוסף המקורי? אי אפשר לבטל את הפעולה.')) return;
-    await DB.clear('works'); await DB.clear('settings');
-    works = []; site = { ...DEFAULTS }; pending = []; renderPending();
-    await seedCollection(); fillArtistForm(); renderAll(); showStorage(); toast('הגלריה אופסה');
-  });
 }
 
 /* =========================================================
