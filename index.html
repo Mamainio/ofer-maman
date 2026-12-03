@@ -2,7 +2,7 @@
 <html lang="he" dir="rtl">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-3LuYxliJF8pNsVjrkHNwY9mtcG8FeEi/cg098Al+Bp8=' https://static.cloudflareinsights.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data: blob:; connect-src 'self' https://formsubmit.co https://cloudflareinsights.com https://script.google.com https://script.googleusercontent.com; object-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-X3EA9oMlnoKqyxwz6moJi81pQBxJiMDtzyijm1rY2wA=' https://static.cloudflareinsights.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data: blob:; connect-src 'self' https://formsubmit.co https://cloudflareinsights.com https://script.google.com https://script.googleusercontent.com; object-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="p:domain_verify" content="ea7326e813c7a24d9d954670a6e93c3c"/>
 <title>עופר ממן · Ofer Maman — ריאליזם · ציורי שמן על קנבס</title>
@@ -855,7 +855,7 @@ async function saveSite(){ await DB.put('settings', { key: 'site', value: site }
    The collection — photos live in works/ (full size) and works/thumbs/
    To add/rename built-in works: edit this list and bump COLLECTION_VERSION.
    ========================================================= */
-const COLLECTION_VERSION = 18;
+const COLLECTION_VERSION = 19;
 const DEFAULT_TECHNIQUE = 'שמן על קנבס';
 // Purchase inquiries are sent by e-mail to this address. Empty = the purchase section stays hidden.
 const CONTACT_EMAIL = 'contact@ofermaman.com';          // shown on the site (Cloudflare Email Routing → forwards to the family)
@@ -878,7 +878,7 @@ const COLLECTION = [
   { n: 2, file:'02-vineyard-hills.jpg', title:'טוסקנה, כמובן', en:'Tuscany, Naturally', w:1345, h:1809, year:'2025', cat:127, subject:'land', about:'כרם ובית בגבעות', aboutEn:'Vineyard and House in the Hills' },
   { n:70, file:'70-western-wall.jpg', title:'אבן ירושלמית, מקור', en:'Jerusalem Stone, the Original', w:1800, h:1238, subject:'land', year:'2026', about:'הכותל המערבי', aboutEn:'The Western Wall' },
   { n:69, file:'69-rabbi-shtreimel.jpg', title:'הרב קוק', en:'Rav Kook', w:940, h:1335, subject:'people', year:'2026', about:'דיוקן בשטריימל', aboutEn:'Portrait in a Shtreimel' },
-  { n:68, file:'68-shofar.jpg', title:'תקיעה גדולה', en:'Tekiah Gedolah', w:1474, h:1096, subject:'people', year:'2025', about:'תקיעת שופר', aboutEn:'Blowing the Shofar' },
+  { n:68, file:'68-shofar.jpg', title:'פתיחת שערי שמים', en:'Opening the Gates of Heaven', w:1474, h:1096, subject:'people', year:'2025', about:'תקיעת שופר', aboutEn:'Blowing the Shofar' },
   { n:64, file:'64-doorway-kiss.jpg', title:'בלי קהל, בבקשה', en:'No Audience, Please', w:1138, h:1761, subject:'people', year:'2025', about:'נשיקה בפתח', aboutEn:'A Kiss in the Doorway' },
   { n:65, file:'65-stone-alley-boy.jpg', title:'העיר העתיקה, יום חול', en:'Old City, a Weekday', w:1458, h:1644, subject:'land', year:'2025', about:'ילד בסמטת אבן', aboutEn:'Boy in a Stone Alley' },
   { n:66, file:'66-blue-veil-prayer.jpg', title:'כחול, בכוונה', en:'Blue, with Kavanah', w:1350, h:1800, subject:'people', year:'2024', about:'מתפללת במעטה כחול', aboutEn:'Woman Praying in a Blue Veil' },
@@ -931,7 +931,7 @@ const COLLECTION = [
   { n:43, file:'43-bottle-sand.jpg', title:'הודעה שלא נקראה', en:'Unread Message', w:960, h:664, year:'2026', cat:125, subject:'still', about:'בקבוק בחול', aboutEn:'Bottle in the Sand' },
   { n:44, file:'44-two-figures.jpg', title:'דיאלוג', en:'Dialogue', w:428, h:1056, subject:'people', year:'2024', about:'שתי דמויות לבנות', aboutEn:'Two White Figures' },
   { n:45, file:'45-blue-sails.jpg', title:'מרינה, קוביסטית', en:'Marina, Cubist', w:828, h:804, subject:'land', year:'2024', about:'קומפוזיציה כחולה עם מפרשים', aboutEn:'Blue Composition with Sails' },
-  { n:46, file:'46-hat-portrait.jpg', title:'ותק', en:'Seniority', w:806, h:1400, subject:'people', year:'2025', about:'דיוקן בכובע', aboutEn:'Portrait in a Hat' },
+  { n:46, file:'46-hat-portrait.jpg', title:'הרבי מלובביץ׳', en:'The Lubavitcher Rebbe', w:806, h:1400, subject:'people', year:'2025', about:'דיוקן בכובע', aboutEn:'Portrait in a Hat' },
   { n:47, file:'47-baby-hands.jpg', title:'משקל לידה', en:'Birth Weight', w:1400, h:956, subject:'people', year:'2026', about:'תינוק בכפות ידיים', aboutEn:'Baby in Cupped Hands' },
   { n:48, file:'48-draped-sketch.jpg', title:'טיוטה לאישה', en:'Draft of a Woman', w:1040, h:1400, technique:'רישום בעיפרון', subject:'people', year:'2023', about:'אישה עטופה — רישום', aboutEn:'Draped Woman — Sketch' },
   { n:49, file:'49-autumn-canal.jpg', title:'סתיו, במקום אחר', en:'Autumn, Elsewhere', w:1122, h:1439, subject:'land', year:'2026', about:'עיירה ותעלה בסתיו', aboutEn:'Canal Town in Autumn' },
