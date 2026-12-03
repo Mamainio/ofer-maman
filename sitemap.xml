@@ -8,6 +8,17 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://ofermaman.com/?lang=en"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://ofermaman.com/"/>
     <image:image><image:loc>https://ofermaman.com/works/02-vineyard-hills.jpg</image:loc></image:image>
+    <image:image><image:loc>https://ofermaman.com/works/70-western-wall.jpg</image:loc></image:image>
+    <image:image><image:loc>https://ofermaman.com/works/69-rabbi-shtreimel.jpg</image:loc></image:image>
+    <image:image><image:loc>https://ofermaman.com/works/68-shofar.jpg</image:loc></image:image>
+    <image:image><image:loc>https://ofermaman.com/works/64-doorway-kiss.jpg</image:loc></image:image>
+    <image:image><image:loc>https://ofermaman.com/works/65-stone-alley-boy.jpg</image:loc></image:image>
+    <image:image><image:loc>https://ofermaman.com/works/66-blue-veil-prayer.jpg</image:loc></image:image>
+    <image:image><image:loc>https://ofermaman.com/works/67-prayer-window.jpg</image:loc></image:image>
+    <image:image><image:loc>https://ofermaman.com/works/61-rain-cafe-sketch.jpg</image:loc></image:image>
+    <image:image><image:loc>https://ofermaman.com/works/62-old-woman-cat-sketch.jpg</image:loc></image:image>
+    <image:image><image:loc>https://ofermaman.com/works/63-mother-child-sketch.jpg</image:loc></image:image>
+    <image:image><image:loc>https://ofermaman.com/works/60-wide-hat-sketch.jpg</image:loc></image:image>
     <image:image><image:loc>https://ofermaman.com/works/36-lion-lioness.jpg</image:loc></image:image>
     <image:image><image:loc>https://ofermaman.com/works/03-three-sheep.jpg</image:loc></image:image>
     <image:image><image:loc>https://ofermaman.com/works/04-dancer.jpg</image:loc></image:image>
@@ -66,17 +77,6 @@
     <image:image><image:loc>https://ofermaman.com/works/57-teapot-pear.jpg</image:loc></image:image>
     <image:image><image:loc>https://ofermaman.com/works/58-autumn-road.jpg</image:loc></image:image>
     <image:image><image:loc>https://ofermaman.com/works/59-sailboats-sunset.jpg</image:loc></image:image>
-    <image:image><image:loc>https://ofermaman.com/works/60-wide-hat-sketch.jpg</image:loc></image:image>
-    <image:image><image:loc>https://ofermaman.com/works/61-rain-cafe-sketch.jpg</image:loc></image:image>
-    <image:image><image:loc>https://ofermaman.com/works/62-old-woman-cat-sketch.jpg</image:loc></image:image>
-    <image:image><image:loc>https://ofermaman.com/works/63-mother-child-sketch.jpg</image:loc></image:image>
-    <image:image><image:loc>https://ofermaman.com/works/64-doorway-kiss.jpg</image:loc></image:image>
-    <image:image><image:loc>https://ofermaman.com/works/65-stone-alley-boy.jpg</image:loc></image:image>
-    <image:image><image:loc>https://ofermaman.com/works/66-blue-veil-prayer.jpg</image:loc></image:image>
-    <image:image><image:loc>https://ofermaman.com/works/67-prayer-window.jpg</image:loc></image:image>
-    <image:image><image:loc>https://ofermaman.com/works/68-shofar.jpg</image:loc></image:image>
-    <image:image><image:loc>https://ofermaman.com/works/69-rabbi-shtreimel.jpg</image:loc></image:image>
-    <image:image><image:loc>https://ofermaman.com/works/70-western-wall.jpg</image:loc></image:image>
   </url>
   <url>
     <loc>https://ofermaman.com/?lang=en</loc>
@@ -89,6 +89,72 @@
     <xhtml:link rel="alternate" hreflang="he" href="https://ofermaman.com/art/2/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://ofermaman.com/art/2/?lang=en"/>
     <image:image><image:loc>https://ofermaman.com/works/02-vineyard-hills.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://ofermaman.com/art/70/</loc>
+    <xhtml:link rel="alternate" hreflang="he" href="https://ofermaman.com/art/70/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ofermaman.com/art/70/?lang=en"/>
+    <image:image><image:loc>https://ofermaman.com/works/70-western-wall.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://ofermaman.com/art/69/</loc>
+    <xhtml:link rel="alternate" hreflang="he" href="https://ofermaman.com/art/69/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ofermaman.com/art/69/?lang=en"/>
+    <image:image><image:loc>https://ofermaman.com/works/69-rabbi-shtreimel.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://ofermaman.com/art/68/</loc>
+    <xhtml:link rel="alternate" hreflang="he" href="https://ofermaman.com/art/68/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ofermaman.com/art/68/?lang=en"/>
+    <image:image><image:loc>https://ofermaman.com/works/68-shofar.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://ofermaman.com/art/64/</loc>
+    <xhtml:link rel="alternate" hreflang="he" href="https://ofermaman.com/art/64/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ofermaman.com/art/64/?lang=en"/>
+    <image:image><image:loc>https://ofermaman.com/works/64-doorway-kiss.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://ofermaman.com/art/65/</loc>
+    <xhtml:link rel="alternate" hreflang="he" href="https://ofermaman.com/art/65/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ofermaman.com/art/65/?lang=en"/>
+    <image:image><image:loc>https://ofermaman.com/works/65-stone-alley-boy.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://ofermaman.com/art/66/</loc>
+    <xhtml:link rel="alternate" hreflang="he" href="https://ofermaman.com/art/66/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ofermaman.com/art/66/?lang=en"/>
+    <image:image><image:loc>https://ofermaman.com/works/66-blue-veil-prayer.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://ofermaman.com/art/67/</loc>
+    <xhtml:link rel="alternate" hreflang="he" href="https://ofermaman.com/art/67/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ofermaman.com/art/67/?lang=en"/>
+    <image:image><image:loc>https://ofermaman.com/works/67-prayer-window.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://ofermaman.com/art/61/</loc>
+    <xhtml:link rel="alternate" hreflang="he" href="https://ofermaman.com/art/61/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ofermaman.com/art/61/?lang=en"/>
+    <image:image><image:loc>https://ofermaman.com/works/61-rain-cafe-sketch.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://ofermaman.com/art/62/</loc>
+    <xhtml:link rel="alternate" hreflang="he" href="https://ofermaman.com/art/62/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ofermaman.com/art/62/?lang=en"/>
+    <image:image><image:loc>https://ofermaman.com/works/62-old-woman-cat-sketch.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://ofermaman.com/art/63/</loc>
+    <xhtml:link rel="alternate" hreflang="he" href="https://ofermaman.com/art/63/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ofermaman.com/art/63/?lang=en"/>
+    <image:image><image:loc>https://ofermaman.com/works/63-mother-child-sketch.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://ofermaman.com/art/60/</loc>
+    <xhtml:link rel="alternate" hreflang="he" href="https://ofermaman.com/art/60/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ofermaman.com/art/60/?lang=en"/>
+    <image:image><image:loc>https://ofermaman.com/works/60-wide-hat-sketch.jpg</image:loc></image:image>
   </url>
   <url>
     <loc>https://ofermaman.com/art/36/</loc>
@@ -437,72 +503,6 @@
     <xhtml:link rel="alternate" hreflang="he" href="https://ofermaman.com/art/59/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://ofermaman.com/art/59/?lang=en"/>
     <image:image><image:loc>https://ofermaman.com/works/59-sailboats-sunset.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://ofermaman.com/art/60/</loc>
-    <xhtml:link rel="alternate" hreflang="he" href="https://ofermaman.com/art/60/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://ofermaman.com/art/60/?lang=en"/>
-    <image:image><image:loc>https://ofermaman.com/works/60-wide-hat-sketch.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://ofermaman.com/art/61/</loc>
-    <xhtml:link rel="alternate" hreflang="he" href="https://ofermaman.com/art/61/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://ofermaman.com/art/61/?lang=en"/>
-    <image:image><image:loc>https://ofermaman.com/works/61-rain-cafe-sketch.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://ofermaman.com/art/62/</loc>
-    <xhtml:link rel="alternate" hreflang="he" href="https://ofermaman.com/art/62/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://ofermaman.com/art/62/?lang=en"/>
-    <image:image><image:loc>https://ofermaman.com/works/62-old-woman-cat-sketch.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://ofermaman.com/art/63/</loc>
-    <xhtml:link rel="alternate" hreflang="he" href="https://ofermaman.com/art/63/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://ofermaman.com/art/63/?lang=en"/>
-    <image:image><image:loc>https://ofermaman.com/works/63-mother-child-sketch.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://ofermaman.com/art/64/</loc>
-    <xhtml:link rel="alternate" hreflang="he" href="https://ofermaman.com/art/64/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://ofermaman.com/art/64/?lang=en"/>
-    <image:image><image:loc>https://ofermaman.com/works/64-doorway-kiss.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://ofermaman.com/art/65/</loc>
-    <xhtml:link rel="alternate" hreflang="he" href="https://ofermaman.com/art/65/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://ofermaman.com/art/65/?lang=en"/>
-    <image:image><image:loc>https://ofermaman.com/works/65-stone-alley-boy.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://ofermaman.com/art/66/</loc>
-    <xhtml:link rel="alternate" hreflang="he" href="https://ofermaman.com/art/66/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://ofermaman.com/art/66/?lang=en"/>
-    <image:image><image:loc>https://ofermaman.com/works/66-blue-veil-prayer.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://ofermaman.com/art/67/</loc>
-    <xhtml:link rel="alternate" hreflang="he" href="https://ofermaman.com/art/67/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://ofermaman.com/art/67/?lang=en"/>
-    <image:image><image:loc>https://ofermaman.com/works/67-prayer-window.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://ofermaman.com/art/68/</loc>
-    <xhtml:link rel="alternate" hreflang="he" href="https://ofermaman.com/art/68/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://ofermaman.com/art/68/?lang=en"/>
-    <image:image><image:loc>https://ofermaman.com/works/68-shofar.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://ofermaman.com/art/69/</loc>
-    <xhtml:link rel="alternate" hreflang="he" href="https://ofermaman.com/art/69/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://ofermaman.com/art/69/?lang=en"/>
-    <image:image><image:loc>https://ofermaman.com/works/69-rabbi-shtreimel.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://ofermaman.com/art/70/</loc>
-    <xhtml:link rel="alternate" hreflang="he" href="https://ofermaman.com/art/70/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://ofermaman.com/art/70/?lang=en"/>
-    <image:image><image:loc>https://ofermaman.com/works/70-western-wall.jpg</image:loc></image:image>
   </url>
   <url>
     <loc>https://ofermaman.com/accessibility/</loc>

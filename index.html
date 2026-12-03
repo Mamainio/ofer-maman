@@ -2,7 +2,7 @@
 <html lang="he" dir="rtl">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-CSRqGKCkhi13v2dWpF8P1Da2N7ZPwK83TaiussEl30w=' https://static.cloudflareinsights.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data: blob:; connect-src 'self' https://formsubmit.co https://cloudflareinsights.com https://script.google.com https://script.googleusercontent.com; object-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-c5kbEcqG+oBd3FmNAIZwulmh6a3qpk+hKMBba3YFC9Q=' https://static.cloudflareinsights.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data: blob:; connect-src 'self' https://formsubmit.co https://cloudflareinsights.com https://script.google.com https://script.googleusercontent.com; object-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="p:domain_verify" content="ea7326e813c7a24d9d954670a6e93c3c"/>
 <title>עופר ממן · Ofer Maman — ריאליזם · ציורי שמן על קנבס</title>
@@ -83,7 +83,7 @@
     {
      "@type": "ImageObject",
      "url": "https://ofermaman.com/works/02-vineyard-hills.jpg",
-     "name": "כרם ובית בגבעות",
+     "name": "טוסקנה, כמובן",
      "creator": {
       "@id": "https://ofermaman.com/#artist"
      }
@@ -91,7 +91,7 @@
     {
      "@type": "ImageObject",
      "url": "https://ofermaman.com/works/36-lion-lioness.jpg",
-     "name": "אריה ולביאה",
+     "name": "זוגיות",
      "creator": {
       "@id": "https://ofermaman.com/#artist"
      }
@@ -99,7 +99,7 @@
     {
      "@type": "ImageObject",
      "url": "https://ofermaman.com/works/03-three-sheep.jpg",
-     "name": "שלוש כבשים",
+     "name": "קונצנזוס",
      "creator": {
       "@id": "https://ofermaman.com/#artist"
      }
@@ -107,7 +107,7 @@
     {
      "@type": "ImageObject",
      "url": "https://ofermaman.com/works/04-dancer.jpg",
-     "name": "רקדנית",
+     "name": "חצי סיבוב",
      "creator": {
       "@id": "https://ofermaman.com/#artist"
      }
@@ -115,7 +115,7 @@
     {
      "@type": "ImageObject",
      "url": "https://ofermaman.com/works/05-clementine.jpg",
-     "name": "קלמנטינה קלופה",
+     "name": "קלמנטינה, חלקית",
      "creator": {
       "@id": "https://ofermaman.com/#artist"
      }
@@ -123,7 +123,7 @@
     {
      "@type": "ImageObject",
      "url": "https://ofermaman.com/works/06-poppies.jpg",
-     "name": "פרגים ופרחי בר",
+     "name": "פרגים (לא לקטוף)",
      "creator": {
       "@id": "https://ofermaman.com/#artist"
      }
@@ -131,7 +131,7 @@
     {
      "@type": "ImageObject",
      "url": "https://ofermaman.com/works/01-green-headscarf.jpg",
-     "name": "אישה במטפחת ירוקה",
+     "name": "ירוק, ישיר",
      "creator": {
       "@id": "https://ofermaman.com/#artist"
      }
@@ -139,7 +139,7 @@
     {
      "@type": "ImageObject",
      "url": "https://ofermaman.com/works/07-bench.jpg",
-     "name": "סבא ונכדה על הספסל",
+     "name": "בלי מסכים",
      "creator": {
       "@id": "https://ofermaman.com/#artist"
      }
@@ -147,7 +147,7 @@
     {
      "@type": "ImageObject",
      "url": "https://ofermaman.com/works/08-path-to-sea.jpg",
-     "name": "שביל אל הים",
+     "name": "גישה לחוף",
      "creator": {
       "@id": "https://ofermaman.com/#artist"
      }
@@ -155,7 +155,7 @@
     {
      "@type": "ImageObject",
      "url": "https://ofermaman.com/works/09-coffee-croissant.jpg",
-     "name": "קפה וקרואסון",
+     "name": "הפוך וקרואסון, 08:40",
      "creator": {
       "@id": "https://ofermaman.com/#artist"
      }
@@ -163,7 +163,7 @@
     {
      "@type": "ImageObject",
      "url": "https://ofermaman.com/works/10-window.jpg",
-     "name": "אישה ליד החלון",
+     "name": "היא לא תסתובב",
      "creator": {
       "@id": "https://ofermaman.com/#artist"
      }
@@ -171,7 +171,7 @@
     {
      "@type": "ImageObject",
      "url": "https://ofermaman.com/works/11-red-roses.jpg",
-     "name": "ורדים אדומים",
+     "name": "אדום, בלי ולנטיין",
      "creator": {
       "@id": "https://ofermaman.com/#artist"
      }
@@ -855,7 +855,7 @@ async function saveSite(){ await DB.put('settings', { key: 'site', value: site }
    The collection — photos live in works/ (full size) and works/thumbs/
    To add/rename built-in works: edit this list and bump COLLECTION_VERSION.
    ========================================================= */
-const COLLECTION_VERSION = 16;
+const COLLECTION_VERSION = 17;
 const DEFAULT_TECHNIQUE = 'שמן על קנבס';
 // Purchase inquiries are sent by e-mail to this address. Empty = the purchase section stays hidden.
 const CONTACT_EMAIL = 'contact@ofermaman.com';          // shown on the site (Cloudflare Email Routing → forwards to the family)
@@ -875,76 +875,76 @@ const waShareLink = w => `https://wa.me/?text=${encodeURIComponent(L().waShare(t
 const sizeOf = w => w.dimensions ? (/\d$/.test(w.dimensions) ? `\u2066${w.dimensions}\u2069 ${L().cm}` : w.dimensions) : '';
 const COLLECTION = [
   // Order here = order on the site (n stays the catalogue number). The vineyard opens the gallery, then the newest works.
-  { n: 2, file:'02-vineyard-hills.jpg', title:'כרם ובית בגבעות', en:'Vineyard and House in the Hills', w:1345, h:1809, year:'2025', cat:127, subject:'land' },
-  { n:70, file:'70-western-wall.jpg', title:'הכותל המערבי', en:'The Western Wall', w:1800, h:1238, subject:'land', year:'2026' },
-  { n:69, file:'69-rabbi-shtreimel.jpg', title:'רב בשטריימל', en:'Rabbi in a Shtreimel', w:940, h:1335, subject:'people', year:'2026' },
-  { n:68, file:'68-shofar.jpg', title:'תקיעת שופר', en:'Blowing the Shofar', w:1474, h:1096, subject:'people', year:'2025' },
-  { n:64, file:'64-doorway-kiss.jpg', title:'נשיקה בפתח', en:'A Kiss in the Doorway', w:1138, h:1761, subject:'people', year:'2025' },
-  { n:65, file:'65-stone-alley-boy.jpg', title:'ילד בסמטת אבן', en:'Boy in a Stone Alley', w:1458, h:1644, subject:'land', year:'2025' },
-  { n:66, file:'66-blue-veil-prayer.jpg', title:'מתפללת במעטה כחול', en:'Woman Praying in a Blue Veil', w:1350, h:1800, subject:'people', year:'2024' },
-  { n:67, file:'67-prayer-window.jpg', title:'תפילה מול החלון', en:'Prayer at the Window', w:1215, h:1700, subject:'people', year:'2026' },
-  { n:61, file:'61-rain-cafe-sketch.jpg', title:'גשם ליד בית הקפה — רישום', en:'Rain by the Café — Sketch', w:1279, h:1661, technique:'רישום בעיפרון', subject:'people', year:'2024' },
-  { n:62, file:'62-old-woman-cat-sketch.jpg', title:'הזקנה והחתול בחלון — רישום', en:'Old Woman and Cat at the Window — Sketch', w:1193, h:1651, technique:'רישום בעיפרון', subject:'people', year:'2024' },
-  { n:63, file:'63-mother-child-sketch.jpg', title:'אם וילד — רישום', en:'Mother and Child — Sketch', w:1364, h:1800, technique:'רישום בעיפרון', subject:'people', year:'2023' },
-  { n:60, file:'60-wide-hat-sketch.jpg', title:'אישה בכובע רחב — רישום', en:'Woman in a Wide Hat — Sketch', w:1228, h:1764, technique:'רישום בעיפרון', subject:'people', year:'2023' },
-  { n:36, file:'36-lion-lioness.jpg', title:'אריה ולביאה', en:'Lion and Lioness', w:968, h:1344, subject:'animals', year:'2025' },
-  { n: 3, file:'03-three-sheep.jpg', title:'שלוש כבשים', en:'Three Sheep', w:786, h:977, subject:'animals', year:'2023' },
-  { n: 4, file:'04-dancer.jpg', title:'רקדנית', en:'Dancer', w:921, h:1322, year:'2025', cat:136, subject:'people' },
-  { n: 5, file:'05-clementine.jpg', title:'קלמנטינה קלופה', en:'Peeled Clementine', w:985, h:1430, year:'2026', cat:132, subject:'still' },
-  { n: 6, file:'06-poppies.jpg', title:'פרגים ופרחי בר', en:'Poppies and Wildflowers', w:1890, h:2400, subject:'flowers', year:'2024' },
-  { n: 1, file:'01-green-headscarf.jpg', title:'אישה במטפחת ירוקה', en:'Woman in a Green Headscarf', w:1253, h:1853, year:'2026', cat:105, subject:'people' },
-  { n: 7, file:'07-bench.jpg', title:'סבא ונכדה על הספסל', en:'Grandfather and Granddaughter on a Bench', w:1288, h:1726, year:'2026', cat:131, subject:'people' },
-  { n: 8, file:'08-path-to-sea.jpg', title:'שביל אל הים', en:'Path to the Sea', w:730, h:1063, subject:'land', year:'2025' },
-  { n: 9, file:'09-coffee-croissant.jpg', title:'קפה וקרואסון', en:'Coffee and Croissant', w:762, h:1118, year:'2026', cat:109, subject:'still' },
-  { n:10, file:'10-window.jpg', title:'אישה ליד החלון', en:'Woman by the Window', w:1719, h:2400, subject:'people', year:'2026' },
-  { n:11, file:'11-red-roses.jpg', title:'ורדים אדומים', en:'Red Roses', w:1120, h:1663, subject:'flowers', year:'2023' },
-  { n:12, file:'12-field-two-trees.jpg', title:'שדה ושני עצים', en:'Field with Two Trees', w:1937, h:2024, subject:'land', year:'2024' },
-  { n:13, file:'13-ewe-and-lamb.jpg', title:'כבשה וטלה', en:'Ewe and Lamb', w:894, h:1145, subject:'animals', year:'2023' },
-  { n:14, file:'14-lemon-glass.jpg', title:'כוס מים ולימון', en:'Glass of Water and Lemon', w:1751, h:2400, year:'2026', cat:129, subject:'still' },
-  { n:15, file:'15-flower-basket.jpg', title:'סל הפרחים', en:'The Flower Basket', w:1261, h:1582, subject:'people', year:'2024' },
-  { n:16, file:'16-calla-lilies.jpg', title:'קאלות לבנות', en:'White Calla Lilies', w:621, h:962, subject:'flowers', year:'2024' },
-  { n:17, file:'17-seaside-alley.jpg', title:'סמטה מול הים', en:'Alley by the Sea', w:1691, h:2400, subject:'land', year:'2024' },
-  { n:18, file:'18-woman-at-tap.jpg', title:'אישה ליד הברז', en:'Woman at the Water Tap', w:1195, h:1697, year:'2026', cat:124, subject:'people' },
-  { n:19, file:'19-vegetables.jpg', title:'טבע דומם עם ירקות', en:'Still Life with Vegetables', w:2400, h:1800, subject:'still', year:'2023' },
-  { n:20, file:'20-yellow-hill.jpg', title:'גבעה צהובה', en:'Yellow Hill', w:1331, h:1861, year:'2026', cat:112, subject:'land' },
+  { n: 2, file:'02-vineyard-hills.jpg', title:'טוסקנה, כמובן', en:'Tuscany, Naturally', w:1345, h:1809, year:'2025', cat:127, subject:'land', about:'כרם ובית בגבעות', aboutEn:'Vineyard and House in the Hills' },
+  { n:70, file:'70-western-wall.jpg', title:'אבן ירושלמית, מקור', en:'Jerusalem Stone, the Original', w:1800, h:1238, subject:'land', year:'2026', about:'הכותל המערבי', aboutEn:'The Western Wall' },
+  { n:69, file:'69-rabbi-shtreimel.jpg', title:'שטריימל, מקרוב', en:'Shtreimel, Up Close', w:940, h:1335, subject:'people', year:'2026', about:'רב בשטריימל', aboutEn:'Rabbi in a Shtreimel' },
+  { n:68, file:'68-shofar.jpg', title:'תקיעה גדולה', en:'Tekiah Gedolah', w:1474, h:1096, subject:'people', year:'2025', about:'תקיעת שופר', aboutEn:'Blowing the Shofar' },
+  { n:64, file:'64-doorway-kiss.jpg', title:'בלי קהל, בבקשה', en:'No Audience, Please', w:1138, h:1761, subject:'people', year:'2025', about:'נשיקה בפתח', aboutEn:'A Kiss in the Doorway' },
+  { n:65, file:'65-stone-alley-boy.jpg', title:'העיר העתיקה, יום חול', en:'Old City, a Weekday', w:1458, h:1644, subject:'land', year:'2025', about:'ילד בסמטת אבן', aboutEn:'Boy in a Stone Alley' },
+  { n:66, file:'66-blue-veil-prayer.jpg', title:'כחול, בכוונה', en:'Blue, with Kavanah', w:1350, h:1800, subject:'people', year:'2024', about:'מתפללת במעטה כחול', aboutEn:'Woman Praying in a Blue Veil' },
+  { n:67, file:'67-prayer-window.jpg', title:'ורוד מבחוץ', en:'Pink Outside', w:1215, h:1700, subject:'people', year:'2026', about:'תפילה מול החלון', aboutEn:'Prayer at the Window' },
+  { n:61, file:'61-rain-cafe-sketch.jpg', title:'סגור בגלל מזג האוויר', en:'Closed Due to Weather', w:1279, h:1661, technique:'רישום בעיפרון', subject:'people', year:'2024', about:'גשם ליד בית הקפה — רישום', aboutEn:'Rain by the Café — Sketch' },
+  { n:62, file:'62-old-woman-cat-sketch.jpg', title:'ועד הבית', en:'The Building Committee', w:1193, h:1651, technique:'רישום בעיפרון', subject:'people', year:'2024', about:'הזקנה והחתול בחלון — רישום', aboutEn:'Old Woman and Cat at the Window — Sketch' },
+  { n:63, file:'63-mother-child-sketch.jpg', title:'מרחב מוגן', en:'Safe Room', w:1364, h:1800, technique:'רישום בעיפרון', subject:'people', year:'2023', about:'אם וילד — רישום', aboutEn:'Mother and Child — Sketch' },
+  { n:60, file:'60-wide-hat-sketch.jpg', title:'פרופיל', en:'Profile', w:1228, h:1764, technique:'רישום בעיפרון', subject:'people', year:'2023', about:'אישה בכובע רחב — רישום', aboutEn:'Woman in a Wide Hat — Sketch' },
+  { n:36, file:'36-lion-lioness.jpg', title:'זוגיות', en:'Relationship', w:968, h:1344, subject:'animals', year:'2025', about:'אריה ולביאה', aboutEn:'Lion and Lioness' },
+  { n: 3, file:'03-three-sheep.jpg', title:'קונצנזוס', en:'Consensus', w:786, h:977, subject:'animals', year:'2023', about:'שלוש כבשים', aboutEn:'Three Sheep' },
+  { n: 4, file:'04-dancer.jpg', title:'חצי סיבוב', en:'Half a Turn', w:921, h:1322, year:'2025', cat:136, subject:'people', about:'רקדנית', aboutEn:'Dancer' },
+  { n: 5, file:'05-clementine.jpg', title:'קלמנטינה, חלקית', en:'Clementine, Partially', w:985, h:1430, year:'2026', cat:132, subject:'still', about:'קלמנטינה קלופה', aboutEn:'Peeled Clementine' },
+  { n: 6, file:'06-poppies.jpg', title:'פרגים (לא לקטוף)', en:'Poppies (Do Not Pick)', w:1890, h:2400, subject:'flowers', year:'2024', about:'פרגים ופרחי בר', aboutEn:'Poppies and Wildflowers' },
+  { n: 1, file:'01-green-headscarf.jpg', title:'ירוק, ישיר', en:'Green, Direct', w:1253, h:1853, year:'2026', cat:105, subject:'people', about:'אישה במטפחת ירוקה', aboutEn:'Woman in a Green Headscarf' },
+  { n: 7, file:'07-bench.jpg', title:'בלי מסכים', en:'No Screens', w:1288, h:1726, year:'2026', cat:131, subject:'people', about:'סבא ונכדה על הספסל', aboutEn:'Grandfather and Granddaughter on a Bench' },
+  { n: 8, file:'08-path-to-sea.jpg', title:'גישה לחוף', en:'Beach Access', w:730, h:1063, subject:'land', year:'2025', about:'שביל אל הים', aboutEn:'Path to the Sea' },
+  { n: 9, file:'09-coffee-croissant.jpg', title:'הפוך וקרואסון, 08:40', en:'Flat White and Croissant, 8:40', w:762, h:1118, year:'2026', cat:109, subject:'still', about:'קפה וקרואסון', aboutEn:'Coffee and Croissant' },
+  { n:10, file:'10-window.jpg', title:'היא לא תסתובב', en:'She Won’t Turn Around', w:1719, h:2400, subject:'people', year:'2026', about:'אישה ליד החלון', aboutEn:'Woman by the Window' },
+  { n:11, file:'11-red-roses.jpg', title:'אדום, בלי ולנטיין', en:'Red, Without Valentine’s', w:1120, h:1663, subject:'flowers', year:'2023', about:'ורדים אדומים', aboutEn:'Red Roses' },
+  { n:12, file:'12-field-two-trees.jpg', title:'שני עצים, הרבה שמיים', en:'Two Trees, a Lot of Sky', w:1937, h:2024, subject:'land', year:'2024', about:'שדה ושני עצים', aboutEn:'Field with Two Trees' },
+  { n:13, file:'13-ewe-and-lamb.jpg', title:'חינוך ביתי', en:'Homeschooling', w:894, h:1145, subject:'animals', year:'2023', about:'כבשה וטלה', aboutEn:'Ewe and Lamb' },
+  { n:14, file:'14-lemon-glass.jpg', title:'מחקר בשקיפות', en:'A Study in Transparency', w:1751, h:2400, year:'2026', cat:129, subject:'still', about:'כוס מים ולימון', aboutEn:'Glass of Water and Lemon' },
+  { n:15, file:'15-flower-basket.jpg', title:'שוק הפרחים, לפני שש', en:'Flower Market, Before Six', w:1261, h:1582, subject:'people', year:'2024', about:'סל הפרחים', aboutEn:'The Flower Basket' },
+  { n:16, file:'16-calla-lilies.jpg', title:'לבן (שלושים גוונים)', en:'White (Thirty Shades)', w:621, h:962, subject:'flowers', year:'2024', about:'קאלות לבנות', aboutEn:'White Calla Lilies' },
+  { n:17, file:'17-seaside-alley.jpg', title:'נוף לים, בתוספת תשלום', en:'Sea View, Extra Charge', w:1691, h:2400, subject:'land', year:'2024', about:'סמטה מול הים', aboutEn:'Alley by the Sea' },
+  { n:18, file:'18-woman-at-tap.jpg', title:'הברז בחצר', en:'The Yard Tap', w:1195, h:1697, year:'2026', cat:124, subject:'people', about:'אישה ליד הברז', aboutEn:'Woman at the Water Tap' },
+  { n:19, file:'19-vegetables.jpg', title:'מיז אן פלאס', en:'Mise en Place', w:2400, h:1800, subject:'still', year:'2023', about:'טבע דומם עם ירקות', aboutEn:'Still Life with Vegetables' },
+  { n:20, file:'20-yellow-hill.jpg', title:'תחזית: גשם מקומי', en:'Forecast: Scattered Rain', w:1331, h:1861, year:'2026', cat:112, subject:'land', about:'גבעה צהובה', aboutEn:'Yellow Hill' },
   { n:21, file:'21-french-bulldog.jpg', title:'סוֹל', en:'Sol', w:688, h:971, subject:'animals', year:'2024' },
-  { n:22, file:'22-nude-back.jpg', title:'עירום מהגב', en:'Nude, Back View', w:1773, h:2400, year:'2025', cat:134, subject:'people' },
-  { n:23, file:'23-pink-roses.jpg', title:'ורדים ורודים', en:'Pink Roses', w:1165, h:1105, year:'2025', cat:101, subject:'flowers' },
-  { n:24, file:'24-cliffs-river.jpg', title:'צוקים מעל הנהר', en:'Cliffs above the River', w:1064, h:1658, subject:'land', year:'2024' },
-  { n:25, file:'25-eagle.jpg', title:'עיט בקן', en:'Eagle on Its Nest', w:1328, h:1642, subject:'animals', year:'2023' },
-  { n:26, file:'26-stone-house.jpg', title:'בית אבן בין העצים', en:'Stone House in the Trees', w:1197, h:1730, year:'2026', cat:113, subject:'land' },
-  { n:27, file:'27-woman-swimsuit.jpg', title:'אישה בבגד ים', en:'Woman in a Swimsuit', w:1672, h:2400, subject:'people', year:'2025' },
-  { n:28, file:'28-leaves-ferns.jpg', title:'עלים ושרכים', en:'Leaves and Ferns', w:1156, h:1678, subject:'flowers', year:'2026' },
-  { n:29, file:'29-paris-cafe.jpg', title:'בית קפה ואופניים', en:'Café and Bicycle', w:1057, h:1418, subject:'land', year:'2025' },
-  { n:30, file:'30-dirt-road.jpg', title:'דרך עפר בין השדות', en:'Dirt Road through the Fields', w:1026, h:1403, subject:'land', year:'2025' },
-  { n:31, file:'31-lavender.jpg', title:'שדה לבנדר', en:'Lavender Field', w:930, h:1329, subject:'land', year:'2025' },
-  { n:32, file:'32-horses.jpg', title:'סוסים במרעה', en:'Horses in the Pasture', w:1113, h:1617, year:'2026', cat:135, subject:'animals' },
-  { n:33, file:'33-dry-stream.jpg', title:'ערוץ נחל', en:'Streambed', w:1013, h:1456, subject:'land', year:'2024' },
-  { n:34, file:'34-sweeping-woman.jpg', title:'אישה מטאטאת באור', en:'Woman Sweeping in the Light', w:1138, h:1677, subject:'people', year:'2025' },
-  { n:35, file:'35-waves-beach.jpg', title:'גלים על החוף', en:'Waves on the Shore', w:988, h:1471, subject:'land', year:'2026' },
-  { n:37, file:'37-bull.jpg', title:'שור', en:'The Bull', w:1344, h:1080, subject:'animals', year:'2025' },
-  { n:38, file:'38-umbrella-dog.jpg', title:'האיש עם המטרייה והכלב', en:'Man with an Umbrella and a Dog', w:1381, h:1754, subject:'people', year:'2025' },
-  { n:39, file:'39-woman-oven.jpg', title:'אישה מול התנור', en:'Woman at the Oven', w:956, h:756, subject:'people', year:'2025' },
-  { n:40, file:'40-winter-path.jpg', title:'שביל ועצים בחורף', en:'Winter Path', w:708, h:992, year:'2025', cat:117, subject:'land' },
-  { n:41, file:'41-looking-up.jpg', title:'מבט אל על', en:'Looking Up', w:656, h:1000, year:'2025', cat:122, subject:'people' },
-  { n:42, file:'42-black-horse.jpg', title:'סוס שחור', en:'Black Horse', w:1336, h:984, year:'2025', cat:103, subject:'animals' },
-  { n:43, file:'43-bottle-sand.jpg', title:'בקבוק בחול', en:'Bottle in the Sand', w:960, h:664, year:'2026', cat:125, subject:'still' },
-  { n:44, file:'44-two-figures.jpg', title:'שתי דמויות לבנות', en:'Two White Figures', w:428, h:1056, subject:'people', year:'2024' },
-  { n:45, file:'45-blue-sails.jpg', title:'קומפוזיציה כחולה עם מפרשים', en:'Blue Composition with Sails', w:828, h:804, subject:'land', year:'2024' },
-  { n:46, file:'46-hat-portrait.jpg', title:'דיוקן בכובע', en:'Portrait in a Hat', w:806, h:1400, subject:'people', year:'2025' },
-  { n:47, file:'47-baby-hands.jpg', title:'תינוק בכפות ידיים', en:'Baby in Cupped Hands', w:1400, h:956, subject:'people', year:'2026' },
-  { n:48, file:'48-draped-sketch.jpg', title:'אישה עטופה — רישום', en:'Draped Woman — Sketch', w:1040, h:1400, technique:'רישום בעיפרון', subject:'people', year:'2023' },
-  { n:49, file:'49-autumn-canal.jpg', title:'עיירה ותעלה בסתיו', en:'Canal Town in Autumn', w:1122, h:1439, subject:'land', year:'2026' },
-  { n:50, file:'50-woman-white-hat.jpg', title:'אישה בכובע לבן על הספסל', en:'Woman in a White Hat on a Bench', w:1469, h:983, subject:'people', year:'2026' },
-  { n:51, file:'51-wheat-field.jpg', title:'שדה חיטה ועצים', en:'Wheat Field and Trees', w:1444, h:1008, subject:'land', year:'2026' },
-  { n:52, file:'52-tree-mountains.jpg', title:'עץ מול ההרים', en:'Tree against the Mountains', w:1176, h:1673, subject:'land', year:'2025' },
-  { n:53, file:'53-olive-oil.jpg', title:'טבע דומם עם שמן זית', en:'Still Life with Olive Oil', w:1275, h:1436, subject:'still', year:'2026' },
-  { n:54, file:'54-fair-haired-woman.jpg', title:'דיוקן אישה בשיער בהיר', en:'Portrait of a Fair-Haired Woman', w:1482, h:1700, subject:'people', year:'2026' },
-  { n:55, file:'55-ewe-lamb-flowers.jpg', title:'כבשה וטלה בשדה פרחים', en:'Ewe and Lamb in a Flower Field', w:1471, h:996, subject:'animals', year:'2026' },
-  { n:56, file:'56-sunset-trees.jpg', title:'שקיעה וחמישה עצים', en:'Five Trees at Sunset', w:1826, h:1170, subject:'land', year:'2026' },
-  { n:57, file:'57-teapot-pear.jpg', title:'קומקום ואגס', en:'Teapot and Pear', w:1140, h:1488, technique:'רישום בעפרונות צבעוניים', subject:'still', year:'2024' },
-  { n:58, file:'58-autumn-road.jpg', title:'דרך כפרית בסתיו', en:'Country Road in Autumn', w:1144, h:1471, subject:'land', year:'2026' },
-  { n:59, file:'59-sailboats-sunset.jpg', title:'סירות מפרש בשקיעה', en:'Sailboats at Sunset', w:1791, h:1210, subject:'land', year:'2026' }
+  { n:22, file:'22-nude-back.jpg', title:'גב', en:'Back', w:1773, h:2400, year:'2025', cat:134, subject:'people', about:'עירום מהגב', aboutEn:'Nude, Back View' },
+  { n:23, file:'23-pink-roses.jpg', title:'ורוד, בשלבים', en:'Pink, in Stages', w:1165, h:1105, year:'2025', cat:101, subject:'flowers', about:'ורדים ורודים', aboutEn:'Pink Roses' },
+  { n:24, file:'24-cliffs-river.jpg', title:'גאולוגיה', en:'Geology', w:1064, h:1658, subject:'land', year:'2024', about:'צוקים מעל הנהר', aboutEn:'Cliffs above the River' },
+  { n:25, file:'25-eagle.jpg', title:'נדל״ן', en:'Real Estate', w:1328, h:1642, subject:'animals', year:'2023', about:'עיט בקן', aboutEn:'Eagle on Its Nest' },
+  { n:26, file:'26-stone-house.jpg', title:'מחוץ לרשת', en:'Off the Grid', w:1197, h:1730, year:'2026', cat:113, subject:'land', about:'בית אבן בין העצים', aboutEn:'Stone House in the Trees' },
+  { n:27, file:'27-woman-swimsuit.jpg', title:'אוגוסט', en:'August', w:1672, h:2400, subject:'people', year:'2025', about:'אישה בבגד ים', aboutEn:'Woman in a Swimsuit' },
+  { n:28, file:'28-leaves-ferns.jpg', title:'ירוק, בלי אופק', en:'Green, No Horizon', w:1156, h:1678, subject:'flowers', year:'2026', about:'עלים ושרכים', aboutEn:'Leaves and Ferns' },
+  { n:29, file:'29-paris-cafe.jpg', title:'אירופה, לרגע', en:'Europe, Briefly', w:1057, h:1418, subject:'land', year:'2025', about:'בית קפה ואופניים', aboutEn:'Café and Bicycle' },
+  { n:30, file:'30-dirt-road.jpg', title:'דרך עפר, לא מסומנת', en:'Dirt Road, Unmarked', w:1026, h:1403, subject:'land', year:'2025', about:'דרך עפר בין השדות', aboutEn:'Dirt Road through the Fields' },
+  { n:31, file:'31-lavender.jpg', title:'פרובנס (בערך)', en:'Provence (Roughly)', w:930, h:1329, subject:'land', year:'2025', about:'שדה לבנדר', aboutEn:'Lavender Field' },
+  { n:32, file:'32-horses.jpg', title:'אין להם לאן למהר', en:'Nowhere to Be', w:1113, h:1617, year:'2026', cat:135, subject:'animals', about:'סוסים במרעה', aboutEn:'Horses in the Pasture' },
+  { n:33, file:'33-dry-stream.jpg', title:'נחל אכזב', en:'Intermittent Stream', w:1013, h:1456, subject:'land', year:'2024', about:'ערוץ נחל', aboutEn:'Streambed' },
+  { n:34, file:'34-sweeping-woman.jpg', title:'אור מהצד', en:'Light from the Side', w:1138, h:1677, subject:'people', year:'2025', about:'אישה מטאטאת באור', aboutEn:'Woman Sweeping in the Light' },
+  { n:35, file:'35-waves-beach.jpg', title:'שוב גלים', en:'Waves, Again', w:988, h:1471, subject:'land', year:'2026', about:'גלים על החוף', aboutEn:'Waves on the Shore' },
+  { n:37, file:'37-bull.jpg', title:'שור. קיר אדום.', en:'Bull. Red Wall.', w:1344, h:1080, subject:'animals', year:'2025', about:'שור', aboutEn:'The Bull' },
+  { n:38, file:'38-umbrella-dog.jpg', title:'שני פנסיונרים', en:'Two Retirees', w:1381, h:1754, subject:'people', year:'2025', about:'האיש עם המטרייה והכלב', aboutEn:'Man with an Umbrella and a Dog' },
+  { n:39, file:'39-woman-oven.jpg', title:'טאבון', en:'Taboon', w:956, h:756, subject:'people', year:'2025', about:'אישה מול התנור', aboutEn:'Woman at the Oven' },
+  { n:40, file:'40-winter-path.jpg', title:'חורף, בלי דרמה', en:'Winter, No Drama', w:708, h:992, year:'2025', cat:117, subject:'land', about:'שביל ועצים בחורף', aboutEn:'Winter Path' },
+  { n:41, file:'41-looking-up.jpg', title:'משהו מעל המסגרת', en:'Something Above the Frame', w:656, h:1000, year:'2025', cat:122, subject:'people', about:'מבט אל על', aboutEn:'Looking Up' },
+  { n:42, file:'42-black-horse.jpg', title:'אצולה', en:'Pedigree', w:1336, h:984, year:'2025', cat:103, subject:'animals', about:'סוס שחור', aboutEn:'Black Horse' },
+  { n:43, file:'43-bottle-sand.jpg', title:'הודעה שלא נקראה', en:'Unread Message', w:960, h:664, year:'2026', cat:125, subject:'still', about:'בקבוק בחול', aboutEn:'Bottle in the Sand' },
+  { n:44, file:'44-two-figures.jpg', title:'דיאלוג', en:'Dialogue', w:428, h:1056, subject:'people', year:'2024', about:'שתי דמויות לבנות', aboutEn:'Two White Figures' },
+  { n:45, file:'45-blue-sails.jpg', title:'מרינה, קוביסטית', en:'Marina, Cubist', w:828, h:804, subject:'land', year:'2024', about:'קומפוזיציה כחולה עם מפרשים', aboutEn:'Blue Composition with Sails' },
+  { n:46, file:'46-hat-portrait.jpg', title:'ותק', en:'Seniority', w:806, h:1400, subject:'people', year:'2025', about:'דיוקן בכובע', aboutEn:'Portrait in a Hat' },
+  { n:47, file:'47-baby-hands.jpg', title:'משקל לידה', en:'Birth Weight', w:1400, h:956, subject:'people', year:'2026', about:'תינוק בכפות ידיים', aboutEn:'Baby in Cupped Hands' },
+  { n:48, file:'48-draped-sketch.jpg', title:'טיוטה לאישה', en:'Draft of a Woman', w:1040, h:1400, technique:'רישום בעיפרון', subject:'people', year:'2023', about:'אישה עטופה — רישום', aboutEn:'Draped Woman — Sketch' },
+  { n:49, file:'49-autumn-canal.jpg', title:'סתיו, במקום אחר', en:'Autumn, Elsewhere', w:1122, h:1439, subject:'land', year:'2026', about:'עיירה ותעלה בסתיו', aboutEn:'Canal Town in Autumn' },
+  { n:50, file:'50-woman-white-hat.jpg', title:'עדיין יולי', en:'Still July', w:1469, h:983, subject:'people', year:'2026', about:'אישה בכובע לבן על הספסל', aboutEn:'Woman in a White Hat on a Bench' },
+  { n:51, file:'51-wheat-field.jpg', title:'שבועות, בערך', en:'Around Shavuot', w:1444, h:1008, subject:'land', year:'2026', about:'שדה חיטה ועצים', aboutEn:'Wheat Field and Trees' },
+  { n:52, file:'52-tree-mountains.jpg', title:'עץ אחד, בלי פרשנות', en:'One Tree, No Commentary', w:1176, h:1673, subject:'land', year:'2025', about:'עץ מול ההרים', aboutEn:'Tree against the Mountains' },
+  { n:53, file:'53-olive-oil.jpg', title:'כתית מעולה', en:'Extra Virgin', w:1275, h:1436, subject:'still', year:'2026', about:'טבע דומם עם שמן זית', aboutEn:'Still Life with Olive Oil' },
+  { n:54, file:'54-fair-haired-woman.jpg', title:'בלי פילטר', en:'No Filter', w:1482, h:1700, subject:'people', year:'2026', about:'דיוקן אישה בשיער בהיר', aboutEn:'Portrait of a Fair-Haired Woman' },
+  { n:55, file:'55-ewe-lamb-flowers.jpg', title:'פסטורלה, בלי אירוניה', en:'Pastoral, No Irony', w:1471, h:996, subject:'animals', year:'2026', about:'כבשה וטלה בשדה פרחים', aboutEn:'Ewe and Lamb in a Flower Field' },
+  { n:56, file:'56-sunset-trees.jpg', title:'שקיעה, ובכל זאת', en:'Sunset, Nonetheless', w:1826, h:1170, subject:'land', year:'2026', about:'שקיעה וחמישה עצים', aboutEn:'Five Trees at Sunset' },
+  { n:57, file:'57-teapot-pear.jpg', title:'תה ואגס, בעיפרון', en:'Tea and Pear, in Pencil', w:1140, h:1488, technique:'רישום בעפרונות צבעוניים', subject:'still', year:'2024', about:'קומקום ואגס', aboutEn:'Teapot and Pear' },
+  { n:58, file:'58-autumn-road.jpg', title:'שלכת, יבוא', en:'Foliage, Imported', w:1144, h:1471, subject:'land', year:'2026', about:'דרך כפרית בסתיו', aboutEn:'Country Road in Autumn' },
+  { n:59, file:'59-sailboats-sunset.jpg', title:'מעגן', en:'Anchorage', w:1791, h:1210, subject:'land', year:'2026', about:'סירות מפרש בשקיעה', aboutEn:'Sailboats at Sunset' }
 ];
 
 async function seedCollection(){
